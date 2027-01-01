@@ -56,7 +56,7 @@ nav.main a.cta:hover{background:#f5b301;color:var(--ink)}
 .btn-ghost{background:transparent;color:#fff;border:2px solid #ffffff}
 .btn-line{background:#fff;color:var(--blue-dark);border:2px solid var(--blue)}
 .hero-btns{display:flex;gap:12px;flex-wrap:wrap}
-.hero-nav{position:absolute;left:0;right:0;bottom:18px;display:flex;justify-content:center;align-items:center;gap:14px;z-index:5}
+.photo-slider{position:relative;overflow:hidden;background:#0b2c72}.photo-slider img{width:100%;height:min(52vw,520px);object-fit:cover;display:none}.photo-slider img.on{display:block;animation:fade .6s}.photo-cap{position:absolute;left:20px;bottom:18px;background:rgba(11,44,114,.88);color:#fff;padding:10px 16px;border-radius:999px;font-weight:800}.hero-nav{position:absolute;left:0;right:0;bottom:18px;display:flex;justify-content:center;align-items:center;gap:14px;z-index:5}
 .arrow{width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:var(--blue-dark);font-size:1.15rem;font-weight:800;cursor:pointer}
 .dots{display:flex;gap:8px}
 .dot{width:11px;height:11px;border-radius:50%;background:rgba(255,255,255,.45);border:0;cursor:pointer;padding:0}
@@ -283,6 +283,10 @@ nav.main a.active{background:var(--blue-soft);color:var(--blue-dark)}
   </div>
 </div>
 
+<div class="photo-slider" id="photoSlider" aria-label="Slider foto Kombel">
+<img class="on" src="assets/hero-ditf.jpg" alt="Kegiatan SMKN 12 Surabaya"><img src="assets/jurusan-ditf.jpg" alt="Jurusan SMKN 12 Surabaya"><img src="assets/logo-kombel.jpg" alt="Logo Komunitas Belajar SMKN 12 Surabaya" style="object-fit:contain;background:#fff"><img src="assets/logo-smkn12.jpg" alt="Logo SMK Negeri 12 Surabaya" style="object-fit:contain;background:#fff">
+<div class="photo-cap" id="photoCap">Komunitas Belajar SMKN 12 Surabaya</div>
+<div class="hero-nav"><button class="arrow" id="prevPhoto" aria-label="Foto sebelumnya">‹</button><div class="dots" id="photoDots"></div><button class="arrow" id="nextPhoto" aria-label="Foto berikutnya">›</button></div></div>
 <div class="wrap">
   <div class="pillars">
     <div class="pillar"><h3>📚 Kurikulum Merdeka</h3><p>Pembelajaran yang fleksibel dan berpusat pada murid, dikembangkan bersama di komunitas belajar.</p></div>
@@ -457,7 +461,10 @@ nav.main a.active{background:var(--blue-soft);color:var(--blue-dark)}
   <div class="panel" id="adminPanel"></div>
 </div>
 
-<script src="config.js"></script>
+<script src="config.js">
+// Slider foto halaman muka
+(function(){const imgs=[...document.querySelectorAll('#photoSlider img')];const caps=['Komunitas Belajar SMKN 12 Surabaya','Seni dan Industri Kreatif','Logo Kombel SMKN 12 Surabaya','SMK Negeri 12 Surabaya'];let i=0,t;const dots=document.getElementById('photoDots');imgs.forEach((_,n)=>{const d=document.createElement('button');d.className='dot'+(n?'':' on');d.onclick=()=>show(n);dots.appendChild(d)});function show(n){i=(n+imgs.length)%imgs.length;imgs.forEach((x,k)=>x.classList.toggle('on',k===i));[...dots.children].forEach((x,k)=>x.classList.toggle('on',k===i));document.getElementById('photoCap').textContent=caps[i];clearInterval(t);t=setInterval(()=>show(i+1),4500)}document.getElementById('prevPhoto').onclick=()=>show(i-1);document.getElementById('nextPhoto').onclick=()=>show(i+1);show(0)})();
+</script>
 <script>
 "use strict";
 const WA_GRUP = "https://chat.whatsapp.com/B6T5h6wit8n5HrwubgV7jt";
