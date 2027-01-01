@@ -504,7 +504,7 @@ function migrate(d){
     out.about = DEFAULTS.about;
   const vids={w1:"Q-lLbR4OrV0",w2:"_hWnPbq7MyM",w3:"wKsxrnmdLoI"};
   out.webinar.forEach(w=>{ if(!w.video && vids[w.id]) w.video=vids[w.id]; });
-  if(!Array.isArray(out.galeri)) out.galeri = [];
+  if(!Array.isArray(out.galeri)) out.galeri = []; if(!out.contact || out.contact.includes('[Alamat sekolah]')) out.contact = DEFAULTS.contact;
   return out;
 }
 function loadLocal(){
