@@ -157,7 +157,27 @@ input.f:focus,textarea.f:focus{outline:2px solid var(--blue);border-color:var(--
 .mini.blue{background:var(--blue);color:#fff}
 .btn-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
 .thumb{width:110px;height:76px;object-fit:cover;border-radius:10px;border:1px solid var(--line)}
+.has-sub{position:relative}
+.has-sub>a::after{content:" ▾"}
+.submenu{display:none;position:absolute;top:100%;left:0;min-width:280px;background:#fff;border:1px solid var(--line);border-top:4px solid var(--yellow);border-radius:0 0 14px 14px;box-shadow:0 18px 36px rgba(15,58,150,.18);padding:10px;z-index:70}
+.has-sub:hover .submenu,.has-sub:focus-within .submenu{display:block}
+.submenu a{display:block;padding:9px 12px;border-radius:9px}
+.submenu a.sub2{padding-left:30px;font-size:.86rem;color:var(--muted)}
+.submenu .sub-head{font-weight:800;color:var(--blue-dark);padding:9px 12px 3px;font-size:.86rem;letter-spacing:.6px}
+nav.main a.active{background:var(--blue-soft);color:var(--blue-dark)}
+.crumb{color:var(--muted);font-size:.9rem;font-weight:700;margin-bottom:14px}
+.crumb a{text-decoration:none}
+.page-body p{color:var(--muted);margin-bottom:14px;max-width:900px}
+.page-body ul{margin:0 0 16px 20px;color:var(--muted)}
+.page-body li{margin-bottom:6px}
+.teacher-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}
+.teacher{background:#fff;border:1px solid var(--line);border-radius:12px;padding:13px 16px;font-weight:700;color:var(--blue-dark);box-shadow:0 3px 12px rgba(15,58,150,.07)}
+.video{position:relative;padding-top:56.25%;border-radius:12px;overflow:hidden;margin-bottom:14px;background:#000}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 @media(max-width:1020px){
+  .submenu{position:static;box-shadow:none;border:0;border-left:4px solid var(--yellow);border-radius:0;margin:0 0 6px 12px;padding:4px 0}
+  .has-sub .submenu{display:block}
+  .teacher-grid{grid-template-columns:1fr 1fr}
   nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;padding:12px 18px 18px;box-shadow:0 16px 30px rgba(15,58,150,.16);border-bottom:4px solid var(--yellow)}
   nav.main.open{display:flex}
   nav.main a{padding:12px}
@@ -172,7 +192,7 @@ input.f:focus,textarea.f:focus{outline:2px solid var(--blue);border-color:var(--
   .brand p{font-size:.74rem}
   .logo{width:46px;height:46px;flex-basis:46px}
   .slide{min-height:380px;padding:42px 0 80px}
-  .g3,.g2,.pillars,.jurusan{grid-template-columns:1fr}
+  .g3,.g2,.pillars,.jurusan,.teacher-grid{grid-template-columns:1fr}
   .pillars{margin-top:-30px}
   section{padding:44px 0}
   .panel{padding:20px}
@@ -198,26 +218,43 @@ input.f:focus,textarea.f:focus{outline:2px solid var(--blue);border-color:var(--
     </div>
     <button class="burger" id="burger" aria-label="Buka menu">☰</button>
     <nav class="main" id="mainNav">
-      <a href="#beranda">Beranda</a>
-      <a href="#profil">Profil</a>
-      <a href="#ksrg">KSRG</a>
-      <a href="#webinar">Webinar</a>
-      <a href="#berita">Berita</a>
-      <a href="#galeri">Galeri</a>
-      <a href="#kontak" class="cta">Kontak</a>
+      <a href="#/halaman-muka" data-route="halaman-muka">HALAMAN MUKA</a>
+      <div class="has-sub">
+        <a href="#/ksrg" data-route="ksrg">KSRG</a>
+        <div class="submenu">
+          <a href="#/ksrg/workshop-ksrg">WORKSHOP KSRG</a>
+          <a href="#/ksrg/kelas-digital">KELAS DIGITAL</a>
+          <a href="#/ksrg/karya-guru">KARYA GURU</a>
+          <a class="sub2" href="#/ksrg/karya-guru/desain-interior">DESAIN INTERIOR</a>
+          <a class="sub2" href="#/ksrg/karya-guru/produksi-film">PRODUKSI FILM</a>
+          <a class="sub2" href="#/ksrg/karya-guru/dkv">DKV</a>
+          <a class="sub2" href="#/ksrg/karya-guru/kriya-kulit">KRIYA KULIT</a>
+          <a class="sub2" href="#/ksrg/karya-guru/seni-musik">SENI MUSIK</a>
+          <a class="sub2" href="#/ksrg/karya-guru/animasi">ANIMASI</a>
+          <a class="sub2" href="#/ksrg/karya-guru/informatika">INFORMATIKA</a>
+          <a class="sub2" href="#/ksrg/karya-guru/umum">UMUM</a>
+          <a class="sub2" href="#/ksrg/karya-guru/seni-lukis">SENI LUKIS</a>
+          <a href="#/ksrg/karya-siswa">KARYA SISWA</a>
+          <a href="#/ksrg/dashboard-alumni">DASHBOARD ALUMNI</a>
+          <a href="#/ksrg/kelas-digital-chromebook">KELAS DIGITAL CHROMEBOOK</a>
+        </div>
+      </div>
+      <a href="#/webinar" data-route="webinar">WEBINAR</a>
+      <a href="#/kontak" data-route="kontak" class="cta">KONTAK</a>
     </nav>
   </div>
 </header>
 
 <div class="ticker" aria-hidden="true"><span class="ticker-in" id="tickerText">Selamat datang di Komunitas Belajar SMK Negeri 12 Surabaya — Kurikulum Merdeka • Merdeka Belajar • Merdeka Mengajar • KSRG Kandidat Sekolah Rujukan Google</span></div>
 
+<main id="homePage">
 <div class="hero" id="beranda">
   <div class="slide s1 on"><div class="wrap">
     <span class="kicker">Komunitas Belajar</span>
     <h2 id="heroTitle">Belajar Bersama, Tumbuh Bersama di SMKN 12 Surabaya</h2>
     <p id="heroSub">Wadah guru SMK Negeri 12 Surabaya untuk berbagi praktik baik, berkolaborasi, dan mengembangkan pembelajaran yang berpihak pada murid.</p>
     <div class="hero-btns">
-      <a class="btn btn-yellow" href="#ksrg">Lihat Program KSRG</a>
+      <a class="btn btn-yellow" href="#/ksrg">Lihat Program KSRG</a>
       <a class="btn btn-ghost" href="https://chat.whatsapp.com/B6T5h6wit8n5HrwubgV7jt" target="_blank" rel="noopener">Gabung Grup WhatsApp</a>
     </div>
   </div></div>
@@ -227,7 +264,7 @@ input.f:focus,textarea.f:focus{outline:2px solid var(--blue);border-color:var(--
     <p>Menguatkan kompetensi guru melalui komunitas belajar: refleksi, berbagi karya, dan pendampingan pembelajaran berbasis teknologi.</p>
     <div class="hero-btns">
       <a class="btn btn-yellow" href="#profil">Tentang Kombel</a>
-      <a class="btn btn-ghost" href="#webinar">Ikuti Webinar</a>
+      <a class="btn btn-ghost" href="#/webinar">Ikuti Webinar</a>
     </div>
   </div></div>
   <div class="slide s3"><div class="wrap">
@@ -235,7 +272,7 @@ input.f:focus,textarea.f:focus{outline:2px solid var(--blue);border-color:var(--
     <h2>Kandidat Sekolah <em>Rujukan Google</em></h2>
     <p>SMKN 12 Surabaya mengikuti program Kandidat Sekolah Rujukan Google (KSRG) — bootcamp 13–15 Agustus 2024 dan sertifikat diterima 23 Desember 2024.</p>
     <div class="hero-btns">
-      <a class="btn btn-yellow" href="#ksrg">Jelajahi KSRG</a>
+      <a class="btn btn-yellow" href="#/ksrg">Jelajahi KSRG</a>
       <a class="btn btn-ghost" href="#berita">Berita Terbaru</a>
     </div>
   </div></div>
@@ -287,24 +324,24 @@ input.f:focus,textarea.f:focus{outline:2px solid var(--blue);border-color:var(--
       </div>
     </div>
     <div class="grid g3">
-      <div class="card"><div class="ic">🛠️</div><h3>Workshop KSRG</h3><p>Workshop penguatan kompetensi guru dalam pemanfaatan teknologi Google untuk pembelajaran. [Jadwal dan materi workshop menyusul]</p></div>
-      <div class="card"><div class="ic">🖥️</div><h3>Kelas Digital</h3><p>Pembelajaran kelas digital yang memanfaatkan perangkat dan platform Google di ruang kelas.</p></div>
-      <div class="card"><div class="ic">⌨️</div><h3>Kelas Digital Chromebook</h3><p>Kelas digital berbasis Chromebook untuk pembelajaran yang aktif, kolaboratif, dan paperless.</p></div>
-      <div class="card"><div class="ic">🎨</div><h3>Karya Siswa</h3><p>Galeri karya dan proyek siswa SMKN 12 Surabaya hasil pembelajaran berbasis teknologi. [Karya siswa akan ditampilkan di sini]</p></div>
-      <div class="card"><div class="ic">🎓</div><h3>Dashboard Alumni</h3><p>Data dan jejaring alumni SMKN 12 Surabaya. [Tautan dashboard alumni menyusul]</p></div>
+      <div class="card"><div class="ic">🛠️</div><h3>Workshop KSRG</h3><p>Workshop penguatan kompetensi guru dalam pemanfaatan teknologi Google untuk pembelajaran. [Jadwal dan materi workshop menyusul]</p><a class="more" href="#/ksrg/workshop-ksrg">Buka halaman →</a></div>
+      <div class="card"><div class="ic">🖥️</div><h3>Kelas Digital</h3><p>Pembelajaran kelas digital yang memanfaatkan perangkat dan platform Google di ruang kelas.</p><a class="more" href="#/ksrg/kelas-digital">Buka halaman →</a></div>
+      <div class="card"><div class="ic">⌨️</div><h3>Kelas Digital Chromebook</h3><p>Kelas digital berbasis Chromebook untuk pembelajaran yang aktif, kolaboratif, dan paperless.</p><a class="more" href="#/ksrg/kelas-digital-chromebook">Buka halaman →</a></div>
+      <div class="card"><div class="ic">🎨</div><h3>Karya Siswa</h3><p>Galeri karya dan proyek siswa SMKN 12 Surabaya hasil pembelajaran berbasis teknologi. [Karya siswa akan ditampilkan di sini]</p><a class="more" href="#/ksrg/karya-siswa">Buka halaman →</a></div>
+      <div class="card"><div class="ic">🎓</div><h3>Dashboard Alumni</h3><p>Data dan jejaring alumni SMKN 12 Surabaya. [Tautan dashboard alumni menyusul]</p><a class="more" href="#/ksrg/dashboard-alumni">Buka halaman →</a></div>
       <div class="card"><div class="ic">🏆</div><h3>Sertifikat KSRG</h3><p>Sertifikat Kandidat Sekolah Rujukan Google diterima pada 23 Desember 2024 sebagai pengakuan perjalanan transformasi digital sekolah.</p></div>
     </div>
     <h3 class="sub">Karya Guru per Jurusan</h3>
     <div class="jurusan">
-      <div class="jur"><b>Desain Interior</b><span>Karya guru jurusan Desain Interior</span></div>
-      <div class="jur"><b>Produksi Film</b><span>Karya guru jurusan Produksi Film</span></div>
-      <div class="jur"><b>DKV</b><span>Karya guru jurusan Desain Komunikasi Visual</span></div>
-      <div class="jur"><b>Kriya Kulit</b><span>Karya guru jurusan Kriya Kulit</span></div>
-      <div class="jur"><b>Seni Musik</b><span>Karya guru jurusan Seni Musik</span></div>
-      <div class="jur"><b>Animasi</b><span>Karya guru jurusan Animasi</span></div>
-      <div class="jur"><b>Informatika</b><span>Karya guru jurusan Informatika</span></div>
-      <div class="jur"><b>Umum</b><span>Karya guru mata pelajaran umum</span></div>
-      <div class="jur"><b>Seni Lukis</b><span>Karya guru jurusan Seni Lukis</span></div>
+      <div class="jur"><b><a href="#/ksrg/karya-guru/desain-interior" style="text-decoration:none">Desain Interior</a></b><span>Karya guru jurusan Desain Interior</span></div>
+      <div class="jur"><b><a href="#/ksrg/karya-guru/produksi-film" style="text-decoration:none">Produksi Film</a></b><span>Karya guru jurusan Produksi Film</span></div>
+      <div class="jur"><b><a href="#/ksrg/karya-guru/dkv" style="text-decoration:none">DKV</a></b><span>Karya guru jurusan Desain Komunikasi Visual</span></div>
+      <div class="jur"><b><a href="#/ksrg/karya-guru/kriya-kulit" style="text-decoration:none">Kriya Kulit</a></b><span>Karya guru jurusan Kriya Kulit</span></div>
+      <div class="jur"><b><a href="#/ksrg/karya-guru/seni-musik" style="text-decoration:none">Seni Musik</a></b><span>Karya guru jurusan Seni Musik</span></div>
+      <div class="jur"><b><a href="#/ksrg/karya-guru/animasi" style="text-decoration:none">Animasi</a></b><span>Karya guru jurusan Animasi</span></div>
+      <div class="jur"><b><a href="#/ksrg/karya-guru/informatika" style="text-decoration:none">Informatika</a></b><span>Karya guru jurusan Informatika</span></div>
+      <div class="jur"><b><a href="#/ksrg/karya-guru/umum" style="text-decoration:none">Umum</a></b><span>Karya guru mata pelajaran umum</span></div>
+      <div class="jur"><b><a href="#/ksrg/karya-guru/seni-lukis" style="text-decoration:none">Seni Lukis</a></b><span>Karya guru jurusan Seni Lukis</span></div>
     </div>
   </div>
 </section>
@@ -365,6 +402,9 @@ input.f:focus,textarea.f:focus{outline:2px solid var(--blue);border-color:var(--
   </div>
 </section>
 
+</main>
+<main id="subPage" hidden><section><div class="wrap page-body" id="subContent"></div></section></main>
+
 <footer>
   <div class="wrap">
     <div class="foot-grid">
@@ -375,19 +415,23 @@ input.f:focus,textarea.f:focus{outline:2px solid var(--blue);border-color:var(--
       <div>
         <h4>Menu</h4>
         <ul>
-          <li><a href="#beranda">Beranda</a></li>
-          <li><a href="#profil">Profil</a></li>
-          <li><a href="#ksrg">KSRG</a></li>
-          <li><a href="#webinar">Webinar</a></li>
-          <li><a href="#berita">Berita</a></li>
-          <li><a href="#galeri">Galeri</a></li>
+          <li><a href="#/halaman-muka">HALAMAN MUKA</a></li>
+          <li><a href="#/ksrg">KSRG</a></li>
+          <li><a href="#/ksrg/workshop-ksrg">WORKSHOP KSRG</a></li>
+          <li><a href="#/ksrg/kelas-digital">KELAS DIGITAL</a></li>
+          <li><a href="#/ksrg/karya-guru">KARYA GURU</a></li>
+          <li><a href="#/ksrg/karya-siswa">KARYA SISWA</a></li>
+          <li><a href="#/ksrg/dashboard-alumni">DASHBOARD ALUMNI</a></li>
+          <li><a href="#/ksrg/kelas-digital-chromebook">KELAS DIGITAL CHROMEBOOK</a></li>
+          <li><a href="#/webinar">WEBINAR</a></li>
+          <li><a href="#/kontak">KONTAK</a></li>
         </ul>
       </div>
       <div>
         <h4>Terhubung</h4>
         <ul>
           <li><a href="https://chat.whatsapp.com/B6T5h6wit8n5HrwubgV7jt" target="_blank" rel="noopener">Grup WhatsApp Kombel</a></li>
-          <li><a href="#kontak">Kontak</a></li>
+          <li><a href="#/kontak">Kontak</a></li>
         </ul>
       </div>
     </div>
@@ -420,20 +464,20 @@ const WA_GRUP = "https://chat.whatsapp.com/B6T5h6wit8n5HrwubgV7jt";
 const DEFAULTS = {
   heroTitle: "Belajar Bersama, Tumbuh Bersama di SMKN 12 Surabaya",
   heroSub: "Wadah guru SMK Negeri 12 Surabaya untuk berbagi praktik baik, berkolaborasi, dan mengembangkan pembelajaran yang berpihak pada murid.",
-  about: "Komunitas Belajar (Kombel) SMK Negeri 12 Surabaya adalah wadah kolaborasi guru untuk belajar bersama, berbagi praktik baik, dan meningkatkan kualitas pembelajaran dalam semangat Kurikulum Merdeka — Merdeka Belajar dan Merdeka Mengajar.",
+  about: "Komunitas Belajar SMKN 12 Surabaya merupakan sekelompok pendidik dan tenaga kependidikan yang belajar bersama-sama dan berkolaborasi secara rutin dengan tujuan yang jelas dan terukur untuk meningkatkan kualitas pembelajaran, sehingga berdampak pada hasil belajar peserta didik di SMK Negeri 12 Surabaya. Tujuannya adalah untuk meningkatkan kompetensi pendidik dan membangun budaya belajar bersama yang berkelanjutan.",
   ticker: "Selamat datang di Komunitas Belajar SMK Negeri 12 Surabaya — Kurikulum Merdeka • Merdeka Belajar • Merdeka Mengajar • KSRG Kandidat Sekolah Rujukan Google",
   contact: "[Alamat sekolah] — Komunitas Belajar guru SMKN 12 Surabaya. Email: [email kombel/sekolah]",
   wa: WA_GRUP,
   webinar: [
-    {id:"w1",judul:"Webinar Coaching Pemanfaatan Akun Belajar.id untuk Gemini AI Sebagai Alat Bantu dalam Proses Pembelajaran",tanggal:"2024",isi:"Rekaman webinar Kombel SMKN 12 Surabaya. Tonton: https://www.youtube.com/watch?v=Q-lLbR4OrV0",link:"https://www.youtube.com/watch?v=Q-lLbR4OrV0"},
-    {id:"w2",judul:"Teknik Pelaksanaan Observasi Praktik Kinerja di PMM 2024",tanggal:"3 Februari 2024",isi:"Rekaman webinar Kombel SMKN 12 Surabaya. Tonton: https://www.youtube.com/watch?v=_hWnPbq7MyM",link:"https://www.youtube.com/watch?v=_hWnPbq7MyM"},
-    {id:"w3",judul:"Webinar Pengisian RKH Periode 2 Kinerja di PMM",tanggal:"2024",isi:"Rekaman webinar Kombel SMKN 12 Surabaya. Tonton: https://www.youtube.com/watch?v=wKsxrnmdLoI",link:"https://www.youtube.com/watch?v=wKsxrnmdLoI"}
+    {id:"w1", judul:"Webinar Coaching Pemanfaatan Akun Belajar.id untuk Gemini AI Sebagai alat bantu dalam Proses Pembelajaran", tanggal:"Rekaman Webinar", isi:"Rekaman webinar coaching pemanfaatan akun Belajar.id untuk Gemini AI sebagai alat bantu dalam proses pembelajaran.", video:"Q-lLbR4OrV0"},
+    {id:"w2", judul:"Teknik Pelaksanaan Observasi Praktik Kinerja di PMM 2024", tanggal:"Rekaman Webinar", isi:"Rekaman webinar teknik pelaksanaan observasi praktik kinerja di PMM 2024.", video:"_hWnPbq7MyM"},
+    {id:"w3", judul:"Webinar Pengisihan RKH Periode 2 Kinerja di PMM", tanggal:"Rekaman Webinar", isi:"Rekaman webinar pengisian RKH Periode 2 kinerja di PMM.", video:"wKsxrnmdLoI"}
   ],
   berita: [
     {id:"b1", judul:"Bootcamp KSRG SMKN 12 Surabaya", tanggal:"13–15 Agustus 2024", isi:"SMKN 12 Surabaya mengikuti bootcamp Kandidat Sekolah Rujukan Google (KSRG) pada 13–15 Agustus 2024 sebagai bagian dari transformasi digital pembelajaran.", gambar:""},
     {id:"b2", judul:"Sertifikat KSRG Diterima", tanggal:"23 Desember 2024", isi:"Sertifikat Kandidat Sekolah Rujukan Google diterima SMKN 12 Surabaya pada 23 Desember 2024.", gambar:""}
   ],
-  galeri:[{id:"g1",gambar:"assets/logo-kombel.jpg",judul:"Logo Komunitas Belajar SMKN 12 Surabaya"},{id:"g2",gambar:"https://i.ytimg.com/vi/Q-lLbR4OrV0/hqdefault.jpg",judul:"Webinar Coaching Akun Belajar.id untuk Gemini AI"},{id:"g3",gambar:"https://i.ytimg.com/vi/_hWnPbq7MyM/hqdefault.jpg",judul:"Webinar Observasi Praktik Kinerja di PMM 2024"},{id:"g4",gambar:"https://i.ytimg.com/vi/wKsxrnmdLoI/hqdefault.jpg",judul:"Webinar Pengisian RKH Periode 2 Kinerja di PMM"}]
+  galeri: []
 };
 const CFG = window.KOMBEL_CONFIG || {};
 const ONLINE = !!(CFG.supabaseUrl && CFG.supabaseAnonKey);
@@ -445,10 +489,21 @@ let localAdmin = false;
 const LOCAL_PIN = "121212";
 
 function clone(o){ return JSON.parse(JSON.stringify(o)); }
+function migrate(d){
+  const out = Object.assign(clone(DEFAULTS), d||{});
+  if(!Array.isArray(out.webinar) || !out.webinar.length || out.webinar.some(w=>/^\[Judul webinar/.test(w.judul||"")))
+    out.webinar = clone(DEFAULTS.webinar);
+  if(/^Komunitas Belajar \(Kombel\) SMK Negeri 12 Surabaya adalah wadah/.test(out.about||""))
+    out.about = DEFAULTS.about;
+  const vids={w1:"Q-lLbR4OrV0",w2:"_hWnPbq7MyM",w3:"wKsxrnmdLoI"};
+  out.webinar.forEach(w=>{ if(!w.video && vids[w.id]) w.video=vids[w.id]; });
+  if(!Array.isArray(out.galeri)) out.galeri = [];
+  return out;
+}
 function loadLocal(){
   try{
     const raw = localStorage.getItem(LS_KEY);
-    if(raw){ const d = JSON.parse(raw); return Object.assign(clone(DEFAULTS), d); }
+    if(raw) return migrate(JSON.parse(raw));
   }catch(e){}
   return clone(DEFAULTS);
 }
@@ -497,10 +552,7 @@ function render(){
   document.getElementById("contactText").textContent = state.contact;
   document.getElementById("waLink").href = state.wa || WA_GRUP;
   const wg = document.getElementById("webinarGrid");
-  wg.innerHTML = (state.webinar||[]).length ? state.webinar.map(w=>
-    `<div class="card"><span class="date-badge">📅 ${esc(w.tanggal)}</span><h3>${esc(w.judul)}</h3><p>${esc(w.isi)}</p>
-     <a class="more" href="${esc(state.wa||WA_GRUP)}" target="_blank" rel="noopener">Info di Grup WhatsApp →</a></div>`).join("")
-    : `<div class="empty">Belum ada webinar. Info terbaru dibagikan di grup WhatsApp Kombel.</div>`;
+  wg.innerHTML = webinarCards();
   const ng = document.getElementById("newsGrid");
   ng.innerHTML = (state.berita||[]).length ? state.berita.map(b=>
     `<div class="card">${b.gambar?`<img class="news-img" src="${esc(b.gambar)}" alt="${esc(b.judul)}" loading="lazy">`:""}
@@ -528,8 +580,8 @@ async function loadOnline(){
   try{
     const rows = await api("/rest/v1/kombel_site_content?id=eq.main&select=data");
     if(rows && rows[0] && rows[0].data && Object.keys(rows[0].data).length){
-      state = Object.assign(clone(DEFAULTS), rows[0].data);
-      saveLocal(); render();
+      state = migrate(rows[0].data);
+      saveLocal(); render(); route();
     }
   }catch(e){}
 }
@@ -542,6 +594,157 @@ async function saveOnline(){
   });
   return true;
 }
+
+function webinarCards(){
+  return (state.webinar||[]).length ? state.webinar.map(w=>
+    `<div class="card">${w.video?`<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/${esc(w.video)}" title="${esc(w.judul)}" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>`:""}
+     <span class="date-badge">📅 ${esc(w.tanggal)}</span><h3>${esc(w.judul)}</h3><p>${esc(w.isi)}</p>
+     ${w.video?`<a class="more" href="https://www.youtube.com/watch?v=${esc(w.video)}" target="_blank" rel="noopener">Tonton di YouTube →</a>`:`<a class="more" href="${esc(state.wa||WA_GRUP)}" target="_blank" rel="noopener">Info di Grup WhatsApp →</a>`}</div>`).join("")
+    : `<div class="empty">Belum ada webinar. Info terbaru dibagikan di grup WhatsApp Kombel.</div>`;
+}
+const GURU_KELAS_DIGITAL = ["Budi Santosa, ST","Andika Agus Dirga Putra, S.Ars","Anita Hidayati, S.Pd","Asfiyah, S.Pd.","Asti Iswandari, M.Pd","Azizah Fatimatuz Zuhro, S.Pd","Bambang Siswanto, S.Kom","Cita Alfianingrum, S.Pd","Dra. Fatayat R. Mintarsih, M.Pd","Eka Susmiyatun, S.Pd","Elfira Fikriana, S.Pd., Gr.","Febrian Hendra Prana, S.Pd","Fransiskus Regis Wahyu Wicaksono, S.Pd.","Rezza Iqbal Al Amin, S.Sn.","Hakim Winisudo, S.T","Jefri Azwar Anas, S.Pd","Lilies Sabarati, S.Pd.","Lilik Sriwulan, S.Pd.I","Yoga Indra Permana, S.Pd","Lulu Ghaliah, S.Pd","Moch. Najib, S.Pd.I","Muhammad Muzakki, S.S","Nova Dwi Mulyani, S.Pd, M.Pd","Nur Diana Hazmi, S.Pd, Gr.","Oky Oktavia, S.Pd","Rina Puji Rahayu, S.Pd","Sandra Ade Kurniasari, S.Sos","Setia Rakasiwi, S.Ds","Supiyanto, S.Sn","Yeni Susi Erlinda, S.Pd"];
+function jurCards(){
+  const j=[["Desain Interior","desain-interior"],["Produksi Film","produksi-film"],["DKV","dkv"],["Kriya Kulit","kriya-kulit"],["Seni Musik","seni-musik"],["Animasi","animasi"],["Informatika","informatika"],["Umum","umum"],["Seni Lukis","seni-lukis"]];
+  return `<div class="jurusan">`+j.map(x=>`<div class="jur"><b><a href="#/ksrg/karya-guru/${x[1]}" style="text-decoration:none">${x[0]}</a></b><span>Karya guru ${x[0]}</span></div>`).join("")+`</div>`;
+}
+const PAGES = {
+"ksrg":{title:"KSRG",tag:"KSRG",body:()=>`
+  <p><b>KSRG — Kandidat Sekolah Rujukan Google.</b> SMKN 12 Surabaya mengikuti program Kandidat Sekolah Rujukan Google untuk menguatkan transformasi digital pembelajaran bersama Google for Education.</p>
+  <div class="ksrg-banner"><div><h3>SMKN 12 Surabaya, <em>Kandidat Sekolah Rujukan Google</em></h3><p>Workshop, kelas digital, karya guru, karya siswa, dashboard alumni, dan kelas digital Chromebook.</p></div>
+  <div class="milestones"><div class="mile"><b>9 Juli 2024</b><span>Sesi daring KSRG (Nota Dinas Dinas Pendidikan Jawa Timur 8 Juli 2024)</span></div>
+  <div class="mile"><b>13–15 Agustus 2024</b><span>Bootcamp Pendidik Tersertifikasi Google Level 1</span></div>
+  <div class="mile"><b>23 Desember 2024</b><span>Sertifikat KSRG diterima</span></div></div></div>
+  <div class="grid g3">
+    <div class="card"><div class="ic">🛠️</div><h3>Workshop KSRG</h3><p>Dokumentasi workshop, bootcamp, sertifikat, dan plakat KSRG.</p><a class="more" href="#/ksrg/workshop-ksrg">Buka halaman →</a></div>
+    <div class="card"><div class="ic">🖥️</div><h3>Kelas Digital</h3><p>Guru-guru kelas digital SMKN 12 Surabaya.</p><a class="more" href="#/ksrg/kelas-digital">Buka halaman →</a></div>
+    <div class="card"><div class="ic">🎨</div><h3>Karya Guru</h3><p>Karya guru per jurusan.</p><a class="more" href="#/ksrg/karya-guru">Buka halaman →</a></div>
+    <div class="card"><div class="ic">🧑‍🎓</div><h3>Karya Siswa</h3><p>Portofolio dan karya siswa.</p><a class="more" href="#/ksrg/karya-siswa">Buka halaman →</a></div>
+    <div class="card"><div class="ic">🎓</div><h3>Dashboard Alumni</h3><p>Dashboard alumni SMKN 12 Surabaya 2024.</p><a class="more" href="#/ksrg/dashboard-alumni">Buka halaman →</a></div>
+    <div class="card"><div class="ic">⌨️</div><h3>Kelas Digital Chromebook</h3><p>Kelas digital berbasis Chromebook.</p><a class="more" href="#/ksrg/kelas-digital-chromebook">Buka halaman →</a></div>
+  </div>
+  <h3 class="sub">Galeri Kegiatan</h3><div class="grid g3" id="galGridPage"></div>`},
+"ksrg/workshop-ksrg":{title:"WORKSHOP KSRG",tag:"KSRG",body:()=>`
+  <p>Dokumentasi <b>Workshop KSRG</b> SMKN 12 Surabaya: kegiatan workshop di kelas dan <b>Bootcamp Pendidik Tersertifikasi Google Level 1</b> pada 13–15 Agustus 2024.</p>
+  <div class="grid g3">
+    <div class="card"><div class="ic">🏆</div><h3>Sertifikat KSRG SMKN 12 Surabaya</h3><p>Sertifikat Kandidat Sekolah Rujukan Google diterima 23 Desember 2024.</p></div>
+    <div class="card"><div class="ic">🥇</div><h3>KSRG Pertama di Indonesia untuk Jenjang SMK</h3><p>SMKN 12 Surabaya tercatat sebagai KSRG pertama di Indonesia untuk jenjang SMK.</p></div>
+    <div class="card"><div class="ic">🪧</div><h3>Plakat KSRG SMKN 12 Surabaya</h3><p>Plakat penghargaan program KSRG.</p></div>
+  </div>
+  <h3 class="sub">Foto Kegiatan</h3><div class="grid g3" id="galGridPage"></div>`},
+"ksrg/kelas-digital":{title:"KELAS DIGITAL",tag:"KSRG",body:()=>`
+  <p>Guru-guru <b>Kelas Digital</b> SMKN 12 Surabaya yang memanfaatkan Google Classroom dan platform Google dalam pembelajaran:</p>
+  <div class="teacher-grid">${GURU_KELAS_DIGITAL.map(n=>`<div class="teacher">${esc(n)}</div>`).join("")}</div>`},
+"ksrg/karya-guru":{title:"KARYA GURU",tag:"KSRG",body:()=>`
+  <p><b>Karya Guru</b> Komunitas Belajar SMKN 12 Surabaya per jurusan/bidang:</p>${jurCards()}`},
+"ksrg/karya-guru/desain-interior":{title:"DESAIN INTERIOR",tag:"Karya Guru",body:()=>`
+  <p><b>Desain Interior dan Teknik Furnitur</b> — karya guru jurusan Desain Interior SMKN 12 Surabaya.</p>`},
+"ksrg/karya-guru/produksi-film":{title:"PRODUKSI FILM",tag:"Karya Guru",body:()=>`
+  <p><b>Produksi Film</b> — karya guru jurusan Produksi Film SMKN 12 Surabaya.</p>`},
+"ksrg/karya-guru/dkv":{title:"DKV",tag:"Karya Guru",body:()=>`
+  <p><b>Desain Komunikasi Visual</b> — bidang studi yang mempelajari cara menyampaikan pesan atau informasi secara efektif dan estetis menggunakan elemen-elemen visual, merancang komunikasi yang tepat sasaran dan mudah dipahami audiens.</p>
+  <div class="grid g3">
+    <div class="card"><h3>Majalah</h3><p>Karya desain majalah DKV.</p></div>
+    <div class="card"><h3>Kalender</h3><p>Karya desain kalender DKV.</p></div>
+    <div class="card"><h3>Desain Kaos</h3><p>Karya desain kaos DKV.</p></div>
+    <div class="card"><h3>Menggambar Dasar</h3><p>Karya menggambar dasar DKV.</p></div>
+    <div class="card"><h3>Materi Videografi</h3><p>Videografi adalah seni merekam gambar bergerak dengan kamera — mengatur pencahayaan, sudut kamera, dan komposisi untuk visual yang menarik dan informatif.</p></div>
+    <div class="card"><h3>Website Guru DKV</h3><p>Hasil karya siswa — video clip covered.</p><a class="more" href="https://sites.google.com/guru.smk.belajar.id/gurudkvcom/beranda" target="_blank" rel="noopener">Buka website →</a></div>
+    <div class="card"><h3>LKS Kota Surabaya 2023</h3><p>Wadah peserta berkreasi dan berkompetisi: jadwal, pengumpulan karya, hingga pengumuman pemenang.</p><a class="more" href="https://sites.google.com/guru.smk.belajar.id/lks-gdt-surabaya-2023/beranda" target="_blank" rel="noopener">Buka website →</a></div>
+    <div class="card"><h3>Jurnal Prakerin</h3><p>Google Form &amp; Sheet untuk Prakerin SMKN 12 Surabaya — perekaman kehadiran siswa yang praktis dari mana saja, data cepat dan akurat untuk guru pembimbing.</p></div>
+  </div>`},
+"ksrg/karya-guru/kriya-kulit":{title:"KRIYA KULIT",tag:"Karya Guru",body:()=>`
+  <p>Jurusan <b>Kriya Kulit</b> mengolah bahan kulit menjadi berbagai produk menarik seperti tas dan dompet, dilengkapi profil pengajar serta materi modul ajar, cara pembuatan tas, dan slide bahan dan alat pembuatan karya kulit.</p>`},
+"ksrg/karya-guru/seni-musik":{title:"SENI MUSIK",tag:"Karya Guru",body:()=>`
+  <p><b>Konsentrasi Keahlian Seni Musik</b> — karya guru jurusan Seni Musik SMKN 12 Surabaya.</p>`},
+"ksrg/karya-guru/animasi":{title:"ANIMASI",tag:"Karya Guru",body:()=>`
+  <p><b>Animasi</b> adalah seni menghidupkan gambar-gambar statis sehingga tampak bergerak mulus — ilusi gerakan dari serangkaian gambar yang ditampilkan berurutan dengan cepat.</p>`},
+"ksrg/karya-guru/informatika":{title:"INFORMATIKA",tag:"Karya Guru",body:()=>`
+  <p><b>Website Pembelajaran Informatika</b> — karya guru Informatika SMKN 12 Surabaya.</p>`},
+"ksrg/karya-guru/umum":{title:"UMUM",tag:"Karya Guru",body:()=>`
+  <p><b>Materi Pembelajaran Karya Guru</b> mata pelajaran umum:</p>
+  <ul><li>Karya Guru Bahasa Inggris</li><li>Materi Pembelajaran Karya Guru Matematika (Matriks)</li></ul>`},
+"ksrg/karya-guru/seni-lukis":{title:"SENI LUKIS",tag:"Karya Guru",body:()=>`
+  <p>Melukis adalah cara mengungkapkan ekspresi atau perasaan pembuatnya; dalam program keahlian seni rupa, melukis adalah pengembangan lebih lanjut dari seni menggambar — mengolah media dua dimensi seperti kanvas, kertas, papan, kain, dan dinding untuk mendapat kesan tertentu.</p>
+  <h3 class="sub">Materi Pokok dan Esensial Seni Lukis</h3>
+  <div class="grid g2">
+    <div class="card"><h3>Seni Lukis Media Kering</h3><p>Melukis tanpa campuran bahan cair: pensil, pulpen, charcoal, pensil warna, dan crayon. Diawali sketsa garis tipis, lalu diberi aksen/finishing dengan media kering.</p></div>
+    <div class="card"><h3>Seni Lukis Media Basah</h3><p>Melukis dengan bahan mengandung cairan: tinta bak, cat air, cat akrilik, cat minyak, menggunakan kuas, palet, dan pisau palet.</p></div>
+  </div>`},
+"ksrg/karya-siswa":{title:"KARYA SISWA",tag:"KSRG",body:()=>`
+  <p><b>Karya Siswa</b> SMKN 12 Surabaya:</p>
+  <div class="grid g3">
+    <div class="card"><h3>Video Tugas Akhir XII-DITF</h3><p>Karya tugas akhir siswa Desain Interior dan Teknik Furnitur.</p></div>
+    <div class="card"><h3>Portofolio Siswa X Kriya Logam</h3><p>Portofolio karya siswa Kriya Logam.</p></div>
+    <div class="card"><h3>Pouch Leather</h3><p>Karya jurusan Kriya Kulit — crafter Irfansyah.</p></div>
+    <div class="card"><h3>Clutch Leather</h3><p>Karya jurusan Kriya Kulit — crafter Ayu Puspanoya.</p></div>
+    <div class="card"><h3>Red Apple Bag</h3><p>Karya jurusan Kriya Kulit — crafter Fiandria Fazhara A.</p></div>
+    <div class="card"><h3>Portofolio Siswa X DKV</h3><p>Portofolio karya siswa DKV.</p></div>
+    <div class="card"><h3>English Portfolio</h3><p>Portofolio mapel Bahasa Inggris.</p></div>
+    <div class="card"><h3>Portofolio Karya Siswa X Animasi</h3><p>Portofolio karya siswa Animasi.</p></div>
+    <div class="card"><h3>Tugas Canva Matematika</h3><p>Tugas kelas X dengan Canva.</p></div>
+    <div class="card"><h3>Video Clip Cover Tema Jepang — Siswa DKV</h3><p>Hasil karya video clip cover bertema Jepang oleh siswa DKV.</p></div>
+    <div class="card"><h3>Portofolio Seni Lukis &amp; Seni Musik</h3><p>Portofolio karya siswa Seni Lukis dan Seni Musik.</p></div>
+    <div class="card"><h3>Sinema Rolas — Produksi Film</h3><p>Video karya siswa Produksi Film.</p></div>
+  </div>`},
+"ksrg/dashboard-alumni":{title:"DASHBOARD ALUMNI",tag:"KSRG",body:()=>`
+  <p><b>Dashboard Alumni SMKN 12 Surabaya 2024</b> — data dan jejaring alumni sekolah.</p>
+  <div class="empty">Tautan dashboard alumni akan ditampilkan di sini. [Dashboard menyusul]</div>`},
+"ksrg/kelas-digital-chromebook":{title:"KELAS DIGITAL CHROMEBOOK",tag:"KSRG",body:()=>`
+  <p><b>Kelas Digital Chromebook</b> — pembelajaran kelas digital berbasis Chromebook yang aktif, kolaboratif, dan paperless di SMKN 12 Surabaya.</p>`},
+"webinar":{title:"WEBINAR",tag:"Webinar",body:()=>`
+  <p>Rekaman <b>Webinar</b> Komunitas Belajar SMKN 12 Surabaya:</p>
+  <div class="grid g3">${webinarCards()}</div>
+  <div class="hero-btns" style="margin-top:24px">
+    <a class="btn btn-blue" href="${esc(state.wa||WA_GRUP)}" target="_blank" rel="noopener">JADWAL</a>
+    <a class="btn btn-yellow" href="${esc(state.wa||WA_GRUP)}" target="_blank" rel="noopener">PUBLIKASI</a>
+    <a class="btn btn-line" href="#/kontak">KONTAK</a>
+  </div>
+  <p style="margin-top:12px">Jadwal dan publikasi webinar dibagikan melalui grup WhatsApp Kombel.</p>`},
+"kontak":{title:"KONTAK",tag:"Kontak",body:()=>`
+  <div class="contact-grid">
+    <div class="wa-card"><h3>💬 Grup WhatsApp KOMBEL SMKN12 Surabaya</h3>
+    <p>Saluran utama komunikasi Komunitas Belajar SMKN 12 Surabaya — info kegiatan, webinar, dan berbagi karya guru.</p>
+    <a class="btn btn-wa" href="${esc(state.wa||WA_GRUP)}" target="_blank" rel="noopener">Gabung Grup WhatsApp</a></div>
+    <div class="card"><div class="ic">🏫</div><h3>SMK Negeri 12 Surabaya</h3><p>${esc(state.contact)}</p></div>
+  </div>`}
+};
+const ROUTES = ["halaman-muka", ...Object.keys(PAGES)];
+function renderGaleriInto(id){
+  const el = document.getElementById(id); if(!el) return;
+  el.innerHTML = (state.galeri||[]).length ? state.galeri.map(g=>
+    `<div class="card gal-card"><img class="gal-img" src="${esc(g.gambar)}" alt="${esc(g.judul)}" loading="lazy"><p>${esc(g.judul)}</p></div>`).join("")
+    : `<div class="empty">Foto kegiatan akan ditampilkan di sini. [Galeri masih kosong]</div>`;
+}
+function route(){
+  const h = location.hash || "";
+  if(/access_token|type=recovery/.test(h)) return; // link reset password admin
+  const m = h.match(/^#\/(.+)$/);
+  const home = document.getElementById("homePage");
+  const sub = document.getElementById("subPage");
+  document.querySelectorAll("nav.main a[data-route]").forEach(a=>a.classList.remove("active"));
+  if(!m || m[1]==="halaman-muka"){
+    home.hidden = false; sub.hidden = true;
+    document.title = "Kombel SMKN 12 Surabaya — Komunitas Belajar";
+    const a=document.querySelector('nav.main a[data-route="halaman-muka"]'); if(a)a.classList.add("active");
+    if(m) window.scrollTo({top:0});
+    else if(h.length>1){ const t=document.getElementById(h.slice(1)); if(t) t.scrollIntoView(); }
+    return;
+  }
+  const page = PAGES[m[1]];
+  if(!page){ location.hash = "#/halaman-muka"; return; }
+  home.hidden = true; sub.hidden = false;
+  const top = m[1].split("/")[0];
+  const a=document.querySelector('nav.main a[data-route="'+top+'"]'); if(a)a.classList.add("active");
+  document.title = page.title + " — Kombel SMKN 12 Surabaya";
+  document.getElementById("subContent").innerHTML =
+    `<div class="crumb"><a href="#/halaman-muka">HALAMAN MUKA</a> › ${m[1].startsWith("ksrg/")?'<a href="#/ksrg">KSRG</a> › ':""}${esc(page.title)}</div>
+     <div class="sec-head"><span class="tag">${esc(page.tag)}</span><h2>${esc(page.title)}</h2></div>` + page.body();
+  renderGaleriInto("galGridPage");
+  window.scrollTo({top:0});
+}
+window.addEventListener("hashchange", route);
+
+route();
 loadOnline();
 
 const chatBox = document.getElementById("chatBox");
@@ -770,7 +973,7 @@ function showDashboard(){
 }
 
 async function persist(msg){
-  saveLocal(); render();
+  saveLocal(); render(); route();
   if(ONLINE && session){
     try{ await saveOnline(); showAlert("dashAlert", (msg||"Tersimpan") + " dan terbit online untuk semua pengunjung.", "ok"); }
     catch(e){ showAlert("dashAlert", "Tersimpan di browser ini, tapi gagal terbit online: " + e.message, "info"); }
@@ -902,6 +1105,7 @@ function renderWebinarPane(){
     <label class="f">Judul Webinar</label><input class="f" id="wJudul" value="${esc(cur.judul||"")}">
     <label class="f">Tanggal (teks bebas)</label><input class="f" id="wTanggal" value="${esc(cur.tanggal||"")}">
     <label class="f">Deskripsi</label><textarea class="f" id="wIsi">${esc(cur.isi||"")}</textarea>
+    <label class="f">ID Video YouTube (contoh: Q-lLbR4OrV0)</label><input class="f" id="wVideo" value="${esc(cur.video||"")}">
     <div class="btn-row">
       <button class="btn btn-blue" id="wSave">${editId.webinar ? "Simpan Perubahan" : "Tambah Webinar"}</button>
       ${editId.webinar ? `<button class="mini edit" id="wCancel">Batal Edit</button>` : ""}
@@ -909,7 +1113,7 @@ function renderWebinarPane(){
     <h3 style="color:var(--blue-dark);margin:26px 0 12px">Daftar Webinar</h3>
     ${listRows(state.webinar, "webinar")}`;
   document.getElementById("wSave").addEventListener("click", async ()=>{
-    const item = {judul:val("wJudul").trim(), tanggal:val("wTanggal").trim(), isi:val("wIsi").trim()};
+    const item = {judul:val("wJudul").trim(), tanggal:val("wTanggal").trim(), isi:val("wIsi").trim(), video:val("wVideo").trim()};
     if(!item.judul){ showAlert("dashAlert","Judul webinar wajib diisi."); return; }
     if(editId.webinar){
       const i = state.webinar.findIndex(w=>w.id===editId.webinar);
@@ -1024,7 +1228,7 @@ function renderDataPane(){
     r.onload = async ()=>{
       try{
         const d = JSON.parse(r.result);
-        state = Object.assign(clone(DEFAULTS), d);
+        state = migrate(d);
         await persist("Cadangan dipulihkan");
         showDashboard();
       }catch(err){ showAlert("dashAlert","File cadangan tidak valid."); }
