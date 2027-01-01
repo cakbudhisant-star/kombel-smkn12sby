@@ -1,0 +1,1090 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kombel SMKN 12 Surabaya — Komunitas Belajar</title>
+<meta name="description" content="Komunitas Belajar SMK Negeri 12 Surabaya — Kurikulum Merdeka, Merdeka Belajar, Merdeka Mengajar. KSRG Kandidat Sekolah Rujukan Google.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231a56db'/%3E%3Ccircle cx='32' cy='32' r='15' fill='%23fbbc04'/%3E%3Ctext x='32' y='40' font-size='20' font-family='Arial' font-weight='bold' text-anchor='middle' fill='%2317233b'%3EK%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --blue:#1a56db; --blue-dark:#0f3a96; --blue-soft:#e8f0fe; --yellow:#fbbc04; --yellow-soft:#fef7e0;
+  --ink:#17233b; --muted:#44506a; --bg:#ffffff; --bg-soft:#f6f9ff; --line:#d7e2f5;
+  --green:#137333; --red:#b3261e; --radius:16px; --shadow:0 8px 28px rgba(15,58,150,.13);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",system-ui,-apple-system,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+img{max-width:100%;display:block}
+a{color:var(--blue)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+.topbar{background:var(--blue-dark);color:#ffffff;font-size:.86rem}
+.topbar .wrap{display:flex;justify-content:space-between;gap:14px;padding-top:7px;padding-bottom:7px;flex-wrap:wrap}
+.topbar .clock{font-weight:600;white-space:nowrap}
+.topbar a{color:var(--yellow);font-weight:700;text-decoration:none;white-space:nowrap}
+header.site{background:#ffffff;border-bottom:4px solid var(--yellow);position:sticky;top:0;z-index:60;box-shadow:0 2px 14px rgba(15,58,150,.10)}
+.head-in{display:flex;align-items:center;gap:14px;padding:10px 18px;max-width:1180px;margin:0 auto}
+.logo{width:54px;height:54px;flex:0 0 54px;border-radius:14px;background:linear-gradient(135deg,var(--blue),var(--blue-dark));display:flex;align-items:center;justify-content:center;position:relative}
+.logo::after{content:"";position:absolute;right:6px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--yellow)}
+.logo span{color:#fff;font-size:1.7rem;font-weight:800}
+.brand h1{font-size:1.28rem;line-height:1.15;color:var(--blue-dark);letter-spacing:.2px}
+.brand p{font-size:.82rem;color:var(--muted);font-weight:600}
+nav.main{margin-left:auto;display:flex;align-items:center;gap:2px;flex-wrap:nowrap}
+nav.main a{color:var(--ink);text-decoration:none;font-weight:700;font-size:.92rem;padding:9px 11px;border-radius:10px;white-space:nowrap}
+nav.main a:hover{background:var(--blue-soft);color:var(--blue-dark)}
+nav.main a.cta{background:var(--yellow);color:var(--ink)}
+nav.main a.cta:hover{background:#f5b301;color:var(--ink)}
+.burger{display:none;margin-left:auto;background:var(--blue);color:#fff;border:0;border-radius:10px;font-size:1.25rem;padding:7px 14px;cursor:pointer}
+.ticker{background:var(--yellow);color:var(--ink);overflow:hidden;font-weight:700;font-size:.92rem}
+.ticker-in{display:inline-block;white-space:nowrap;padding:7px 0;animation:tick 75s linear infinite}
+@keyframes tick{from{transform:translateX(100vw)}to{transform:translateX(-100%)}}
+.hero{position:relative;overflow:hidden;background:var(--blue-dark)}
+.slide{display:none;min-height:430px;align-items:center;color:#fff;padding:56px 0 76px}
+.slide.on{display:flex;animation:fade .6s ease}
+@keyframes fade{from{opacity:.25}to{opacity:1}}
+.slide.s1{background:linear-gradient(120deg,#0f3a96 0%,#1a56db 55%,#4285f4 100%)}
+.slide.s2{background:linear-gradient(120deg,#0b2c72 0%,#1450c8 60%,#1a73e8 100%)}
+.slide.s3{background:linear-gradient(120deg,#123f9e 0%,#1a56db 50%,#f9ab00 135%)}
+.slide .kicker{display:inline-block;background:var(--yellow);color:var(--ink);font-weight:800;font-size:.8rem;letter-spacing:1.4px;text-transform:uppercase;padding:5px 14px;border-radius:999px;margin-bottom:16px}
+.slide h2{font-size:clamp(1.9rem,4.6vw,3.1rem);line-height:1.14;max-width:760px;margin-bottom:14px}
+.slide h2 em{font-style:normal;color:var(--yellow)}
+.slide p{max-width:640px;font-size:1.05rem;color:#eaf1ff;margin-bottom:24px}
+.btn{display:inline-block;border:0;cursor:pointer;text-decoration:none;font-weight:800;font-size:.96rem;padding:12px 24px;border-radius:999px;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-yellow{background:var(--yellow);color:var(--ink)}
+.btn-blue{background:var(--blue);color:#fff}
+.btn-ghost{background:transparent;color:#fff;border:2px solid #ffffff}
+.btn-line{background:#fff;color:var(--blue-dark);border:2px solid var(--blue)}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap}
+.hero-nav{position:absolute;left:0;right:0;bottom:18px;display:flex;justify-content:center;align-items:center;gap:14px;z-index:5}
+.arrow{width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:var(--blue-dark);font-size:1.15rem;font-weight:800;cursor:pointer}
+.dots{display:flex;gap:8px}
+.dot{width:11px;height:11px;border-radius:50%;background:rgba(255,255,255,.45);border:0;cursor:pointer;padding:0}
+.dot.on{background:var(--yellow)}
+section{padding:58px 0}
+section.soft{background:var(--bg-soft)}
+.sec-head{max-width:760px;margin-bottom:32px}
+.sec-head .tag{color:var(--blue);font-weight:800;letter-spacing:1.6px;text-transform:uppercase;font-size:.8rem}
+.sec-head h2{font-size:clamp(1.55rem,3.2vw,2.15rem);color:var(--blue-dark);line-height:1.2;margin:6px 0 10px}
+.sec-head p{color:var(--muted)}
+.grid{display:grid;gap:20px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
+.card .ic{width:52px;height:52px;border-radius:14px;background:var(--blue-soft);display:flex;align-items:center;justify-content:center;font-size:1.55rem;margin-bottom:14px}
+.card h3{color:var(--blue-dark);font-size:1.12rem;margin-bottom:8px;line-height:1.3}
+.card p{color:var(--muted);font-size:.95rem}
+.card .more{display:inline-block;margin-top:14px;font-weight:800;text-decoration:none}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:-46px;position:relative;z-index:6}
+.pillar{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:24px;border-top:6px solid var(--blue)}
+.pillar:nth-child(2){border-top-color:var(--yellow)}
+.pillar:nth-child(3){border-top-color:var(--green)}
+.pillar h3{color:var(--blue-dark);margin-bottom:6px}
+.pillar p{color:var(--muted);font-size:.94rem}
+.ksrg-banner{background:linear-gradient(120deg,var(--blue-dark),var(--blue));color:#fff;border-radius:20px;padding:34px;display:grid;grid-template-columns:1.5fr 1fr;gap:26px;align-items:center;margin-bottom:28px}
+.ksrg-banner h3{font-size:1.6rem;line-height:1.25;margin-bottom:10px}
+.ksrg-banner h3 em{font-style:normal;color:var(--yellow)}
+.ksrg-banner p{color:#eaf1ff}
+.milestones{display:grid;gap:12px}
+.mile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);border-radius:14px;padding:14px 18px}
+.mile b{color:var(--yellow);display:block;font-size:1.02rem}
+.mile span{color:#ffffff;font-size:.92rem}
+.jurusan{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.jur{background:#fff;border:1px solid var(--line);border-left:6px solid var(--yellow);border-radius:14px;padding:18px 20px;box-shadow:0 4px 16px rgba(15,58,150,.08)}
+.jur b{color:var(--blue-dark);display:block;font-size:1.02rem}
+.jur span{color:var(--muted);font-size:.9rem}
+h3.sub{color:var(--blue-dark);font-size:1.3rem;margin:34px 0 16px}
+.date-badge{display:inline-block;background:var(--yellow-soft);color:#7a5200;font-weight:800;font-size:.8rem;padding:4px 12px;border-radius:999px;margin-bottom:12px}
+.news-img,.gal-img{width:100%;height:190px;object-fit:cover;border-radius:12px;margin-bottom:14px;background:var(--blue-soft)}
+.gal-card{padding:14px}
+.gal-card p{color:var(--ink);font-weight:700;font-size:.95rem}
+.empty{border:2px dashed var(--line);border-radius:var(--radius);padding:34px;text-align:center;color:var(--muted);background:#fff}
+.contact-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:22px;align-items:stretch}
+.wa-card{background:linear-gradient(130deg,#0d652d,#137333);color:#fff;border-radius:20px;padding:32px}
+.wa-card h3{font-size:1.45rem;margin-bottom:10px}
+.wa-card p{color:#e6f4ea;margin-bottom:20px}
+.btn-wa{background:#25d366;color:#06351a}
+footer{background:var(--blue-dark);color:#dbe7ff;padding:44px 0 26px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px;margin-bottom:28px}
+footer h4{color:#fff;margin-bottom:12px}
+footer a{color:var(--yellow);text-decoration:none;font-weight:700}
+footer p,footer li{font-size:.93rem}
+footer ul{list-style:none}
+footer li{margin-bottom:8px}
+.copy{border-top:1px solid rgba(255,255,255,.25);padding-top:18px;font-size:.88rem;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.admin-link{background:none;border:0;color:var(--yellow);font-weight:800;cursor:pointer;font-size:.9rem;padding:0}
+.chat-fab{position:fixed;right:20px;bottom:20px;z-index:90;background:var(--blue);color:#fff;border:0;border-radius:999px;padding:14px 22px;font-weight:800;font-size:.98rem;box-shadow:0 10px 26px rgba(15,58,150,.4);cursor:pointer}
+.chat-box{position:fixed;right:20px;bottom:86px;z-index:91;width:min(380px,calc(100vw - 32px));background:#fff;border-radius:18px;box-shadow:0 18px 50px rgba(15,58,150,.35);overflow:hidden;display:none;flex-direction:column;border:1px solid var(--line)}
+.chat-box.open{display:flex}
+.chat-head{background:var(--blue-dark);color:#fff;padding:14px 18px;display:flex;justify-content:space-between;align-items:center}
+.chat-head b{font-size:1.02rem}
+.chat-head button{background:none;border:0;color:#fff;font-size:1.2rem;cursor:pointer}
+.chat-body{padding:16px;height:320px;overflow-y:auto;background:var(--bg-soft);display:flex;flex-direction:column;gap:10px}
+.msg{max-width:86%;padding:10px 14px;border-radius:14px;font-size:.92rem;line-height:1.5}
+.msg.bot{background:#fff;border:1px solid var(--line);align-self:flex-start;border-bottom-left-radius:4px}
+.msg.me{background:var(--blue);color:#fff;align-self:flex-end;border-bottom-right-radius:4px}
+.quick{display:flex;flex-wrap:wrap;gap:8px;padding:10px 14px;background:#fff;border-top:1px solid var(--line)}
+.quick button{background:var(--blue-soft);color:var(--blue-dark);border:0;border-radius:999px;padding:7px 13px;font-weight:700;font-size:.83rem;cursor:pointer}
+.chat-in{display:flex;gap:8px;padding:12px 14px;border-top:1px solid var(--line);background:#fff}
+.chat-in input{flex:1;border:1.5px solid var(--line);border-radius:999px;padding:10px 16px;font-size:.93rem;color:var(--ink)}
+.chat-in button{background:var(--yellow);color:var(--ink);border:0;border-radius:999px;padding:10px 18px;font-weight:800;cursor:pointer}
+.overlay{position:fixed;inset:0;background:rgba(11,32,80,.62);z-index:100;display:none;overflow-y:auto;padding:22px 14px}
+.overlay.open{display:block}
+.panel{background:#fff;border-radius:20px;max-width:920px;margin:0 auto;padding:28px;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.panel h2{color:var(--blue-dark);margin-bottom:6px}
+.panel .sub2{color:var(--muted);font-size:.93rem;margin-bottom:18px}
+.login-card{max-width:430px;margin:40px auto}
+label.f{display:block;font-weight:700;font-size:.9rem;color:var(--ink);margin:14px 0 6px}
+input.f,textarea.f,select.f{width:100%;border:1.5px solid var(--line);border-radius:11px;padding:11px 14px;font-size:.95rem;color:var(--ink);background:#fff;font-family:inherit}
+textarea.f{min-height:96px;resize:vertical}
+input.f:focus,textarea.f:focus{outline:2px solid var(--blue);border-color:var(--blue)}
+.alert{border-radius:12px;padding:12px 16px;font-size:.92rem;font-weight:600;margin:14px 0;display:none}
+.alert.err{display:block;background:#fce8e6;color:var(--red)}
+.alert.ok{display:block;background:#e6f4ea;color:var(--green)}
+.alert.info{display:block;background:var(--yellow-soft);color:#7a5200}
+.admin-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.tabs button{background:var(--blue-soft);color:var(--blue-dark);border:0;border-radius:999px;padding:9px 18px;font-weight:800;cursor:pointer;font-size:.92rem}
+.tabs button.on{background:var(--blue);color:#fff}
+.tabpane{display:none}
+.tabpane.on{display:block}
+.row-item{display:flex;justify-content:space-between;align-items:center;gap:12px;border:1px solid var(--line);border-radius:13px;padding:13px 16px;margin-bottom:10px;background:#fff}
+.row-item b{color:var(--ink)}
+.row-item small{color:var(--muted);display:block}
+.mini{border:0;border-radius:9px;padding:8px 14px;font-weight:800;cursor:pointer;font-size:.86rem}
+.mini.edit{background:var(--yellow);color:var(--ink)}
+.mini.del{background:#fce8e6;color:var(--red)}
+.mini.blue{background:var(--blue);color:#fff}
+.btn-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.thumb{width:110px;height:76px;object-fit:cover;border-radius:10px;border:1px solid var(--line)}
+@media(max-width:1020px){
+  nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;padding:12px 18px 18px;box-shadow:0 16px 30px rgba(15,58,150,.16);border-bottom:4px solid var(--yellow)}
+  nav.main.open{display:flex}
+  nav.main a{padding:12px}
+  .burger{display:block}
+  .g3,.pillars,.jurusan{grid-template-columns:1fr 1fr}
+  .ksrg-banner,.contact-grid,.foot-grid{grid-template-columns:1fr}
+}
+@media(max-width:640px){
+  .topbar .wrap{justify-content:center;text-align:center}
+  .topbar .clock{font-size:.82rem}
+  .brand h1{font-size:1.05rem}
+  .brand p{font-size:.74rem}
+  .logo{width:46px;height:46px;flex-basis:46px}
+  .slide{min-height:380px;padding:42px 0 80px}
+  .g3,.g2,.pillars,.jurusan{grid-template-columns:1fr}
+  .pillars{margin-top:-30px}
+  section{padding:44px 0}
+  .panel{padding:20px}
+  .ksrg-banner{padding:24px}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span class="clock" id="clock">Memuat waktu…</span>
+    <a href="https://chat.whatsapp.com/B6T5h6wit8n5HrwubgV7jt" target="_blank" rel="noopener">💬 Gabung Grup WhatsApp Kombel</a>
+  </div>
+</div>
+
+<header class="site">
+  <div class="head-in">
+    <div class="logo" aria-hidden="true"><span>K</span></div>
+    <div class="brand">
+      <h1>Kombel SMKN 12 Surabaya</h1>
+      <p>Komunitas Belajar SMK Negeri 12 Surabaya</p>
+    </div>
+    <button class="burger" id="burger" aria-label="Buka menu">☰</button>
+    <nav class="main" id="mainNav">
+      <a href="#beranda">Beranda</a>
+      <a href="#profil">Profil</a>
+      <a href="#ksrg">KSRG</a>
+      <a href="#webinar">Webinar</a>
+      <a href="#berita">Berita</a>
+      <a href="#galeri">Galeri</a>
+      <a href="#kontak" class="cta">Kontak</a>
+    </nav>
+  </div>
+</header>
+
+<div class="ticker" aria-hidden="true"><span class="ticker-in" id="tickerText">Selamat datang di Komunitas Belajar SMK Negeri 12 Surabaya — Kurikulum Merdeka • Merdeka Belajar • Merdeka Mengajar • KSRG Kandidat Sekolah Rujukan Google</span></div>
+
+<div class="hero" id="beranda">
+  <div class="slide s1 on"><div class="wrap">
+    <span class="kicker">Komunitas Belajar</span>
+    <h2 id="heroTitle">Belajar Bersama, Tumbuh Bersama di SMKN 12 Surabaya</h2>
+    <p id="heroSub">Wadah guru SMK Negeri 12 Surabaya untuk berbagi praktik baik, berkolaborasi, dan mengembangkan pembelajaran yang berpihak pada murid.</p>
+    <div class="hero-btns">
+      <a class="btn btn-yellow" href="#ksrg">Lihat Program KSRG</a>
+      <a class="btn btn-ghost" href="https://chat.whatsapp.com/B6T5h6wit8n5HrwubgV7jt" target="_blank" rel="noopener">Gabung Grup WhatsApp</a>
+    </div>
+  </div></div>
+  <div class="slide s2"><div class="wrap">
+    <span class="kicker">Kurikulum Merdeka</span>
+    <h2>Merdeka Belajar, <em>Merdeka Mengajar</em></h2>
+    <p>Menguatkan kompetensi guru melalui komunitas belajar: refleksi, berbagi karya, dan pendampingan pembelajaran berbasis teknologi.</p>
+    <div class="hero-btns">
+      <a class="btn btn-yellow" href="#profil">Tentang Kombel</a>
+      <a class="btn btn-ghost" href="#webinar">Ikuti Webinar</a>
+    </div>
+  </div></div>
+  <div class="slide s3"><div class="wrap">
+    <span class="kicker">KSRG</span>
+    <h2>Kandidat Sekolah <em>Rujukan Google</em></h2>
+    <p>SMKN 12 Surabaya mengikuti program Kandidat Sekolah Rujukan Google (KSRG) — bootcamp 13–15 Agustus 2024 dan sertifikat diterima 23 Desember 2024.</p>
+    <div class="hero-btns">
+      <a class="btn btn-yellow" href="#ksrg">Jelajahi KSRG</a>
+      <a class="btn btn-ghost" href="#berita">Berita Terbaru</a>
+    </div>
+  </div></div>
+  <div class="hero-nav">
+    <button class="arrow" id="prevSlide" aria-label="Slide sebelumnya">‹</button>
+    <div class="dots" id="dots"></div>
+    <button class="arrow" id="nextSlide" aria-label="Slide berikutnya">›</button>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="pillars">
+    <div class="pillar"><h3>📚 Kurikulum Merdeka</h3><p>Pembelajaran yang fleksibel dan berpusat pada murid, dikembangkan bersama di komunitas belajar.</p></div>
+    <div class="pillar"><h3>🌱 Merdeka Belajar</h3><p>Guru dan murid merdeka mengeksplorasi, berkarya, dan bertumbuh sesuai potensi masing-masing.</p></div>
+    <div class="pillar"><h3>🧑‍🏫 Merdeka Mengajar</h3><p>Berbagi perangkat ajar, karya guru, dan praktik baik antarjurusan di SMKN 12 Surabaya.</p></div>
+  </div>
+</div>
+
+<section id="profil">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Profil</span>
+      <h2>Komunitas Belajar SMKN 12 Surabaya</h2>
+      <p id="aboutText">Komunitas Belajar (Kombel) SMK Negeri 12 Surabaya adalah wadah kolaborasi guru untuk belajar bersama, berbagi praktik baik, dan meningkatkan kualitas pembelajaran dalam semangat Kurikulum Merdeka — Merdeka Belajar dan Merdeka Mengajar.</p>
+    </div>
+    <div class="grid g3">
+      <div class="card"><div class="ic">🤝</div><h3>Kolaborasi Antarjurusan</h3><p>Guru dari berbagai jurusan — Desain Interior, Produksi Film, DKV, Kriya Kulit, Seni Musik, Animasi, Informatika, Umum, dan Seni Lukis — belajar dan berkarya bersama.</p></div>
+      <div class="card"><div class="ic">💡</div><h3>Berbagi Praktik Baik</h3><p>Karya guru, karya siswa, webinar, dan workshop menjadi ruang berbagi ide pembelajaran yang inspiratif.</p></div>
+      <div class="card"><div class="ic">💻</div><h3>Pembelajaran Digital</h3><p>Kelas digital dan pemanfaatan Chromebook mendukung pembelajaran berbasis teknologi di sekolah.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="ksrg" class="soft">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Program Unggulan</span>
+      <h2>KSRG — Kandidat Sekolah Rujukan Google</h2>
+      <p>Perjalanan SMKN 12 Surabaya dalam program Kandidat Sekolah Rujukan Google (KSRG), dari workshop, kelas digital, hingga karya guru dan siswa.</p>
+    </div>
+    <div class="ksrg-banner">
+      <div>
+        <h3>SMKN 12 Surabaya, <em>Kandidat Sekolah Rujukan Google</em></h3>
+        <p>Sekolah mengikuti rangkaian program KSRG untuk menguatkan transformasi digital pembelajaran bersama Google for Education.</p>
+      </div>
+      <div class="milestones">
+        <div class="mile"><b>13–15 Agustus 2024</b><span>Bootcamp KSRG</span></div>
+        <div class="mile"><b>23 Desember 2024</b><span>Sertifikat KSRG diterima</span></div>
+      </div>
+    </div>
+    <div class="grid g3">
+      <div class="card"><div class="ic">🛠️</div><h3>Workshop KSRG</h3><p>Workshop penguatan kompetensi guru dalam pemanfaatan teknologi Google untuk pembelajaran. [Jadwal dan materi workshop menyusul]</p></div>
+      <div class="card"><div class="ic">🖥️</div><h3>Kelas Digital</h3><p>Pembelajaran kelas digital yang memanfaatkan perangkat dan platform Google di ruang kelas.</p></div>
+      <div class="card"><div class="ic">⌨️</div><h3>Kelas Digital Chromebook</h3><p>Kelas digital berbasis Chromebook untuk pembelajaran yang aktif, kolaboratif, dan paperless.</p></div>
+      <div class="card"><div class="ic">🎨</div><h3>Karya Siswa</h3><p>Galeri karya dan proyek siswa SMKN 12 Surabaya hasil pembelajaran berbasis teknologi. [Karya siswa akan ditampilkan di sini]</p></div>
+      <div class="card"><div class="ic">🎓</div><h3>Dashboard Alumni</h3><p>Data dan jejaring alumni SMKN 12 Surabaya. [Tautan dashboard alumni menyusul]</p></div>
+      <div class="card"><div class="ic">🏆</div><h3>Sertifikat KSRG</h3><p>Sertifikat Kandidat Sekolah Rujukan Google diterima pada 23 Desember 2024 sebagai pengakuan perjalanan transformasi digital sekolah.</p></div>
+    </div>
+    <h3 class="sub">Karya Guru per Jurusan</h3>
+    <div class="jurusan">
+      <div class="jur"><b>Desain Interior</b><span>Karya guru jurusan Desain Interior</span></div>
+      <div class="jur"><b>Produksi Film</b><span>Karya guru jurusan Produksi Film</span></div>
+      <div class="jur"><b>DKV</b><span>Karya guru jurusan Desain Komunikasi Visual</span></div>
+      <div class="jur"><b>Kriya Kulit</b><span>Karya guru jurusan Kriya Kulit</span></div>
+      <div class="jur"><b>Seni Musik</b><span>Karya guru jurusan Seni Musik</span></div>
+      <div class="jur"><b>Animasi</b><span>Karya guru jurusan Animasi</span></div>
+      <div class="jur"><b>Informatika</b><span>Karya guru jurusan Informatika</span></div>
+      <div class="jur"><b>Umum</b><span>Karya guru mata pelajaran umum</span></div>
+      <div class="jur"><b>Seni Lukis</b><span>Karya guru jurusan Seni Lukis</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="webinar">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Webinar</span>
+      <h2>Webinar Kombel</h2>
+      <p>Ruang belajar daring bersama narasumber dan praktisi pendidikan. Informasi pendaftaran dibagikan melalui grup WhatsApp Kombel.</p>
+    </div>
+    <div class="grid g3" id="webinarGrid"></div>
+  </div>
+</section>
+
+<section id="berita" class="soft">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Berita</span>
+      <h2>Kabar Kombel</h2>
+      <p>Kegiatan dan kabar terbaru Komunitas Belajar SMKN 12 Surabaya.</p>
+    </div>
+    <div class="grid g3" id="newsGrid"></div>
+  </div>
+</section>
+
+<section id="galeri">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Galeri</span>
+      <h2>Dokumentasi Kegiatan</h2>
+      <p>Foto kegiatan workshop, kelas digital, dan kebersamaan guru SMKN 12 Surabaya.</p>
+    </div>
+    <div class="grid g3" id="galGrid"></div>
+  </div>
+</section>
+
+<section id="kontak" class="soft">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Kontak</span>
+      <h2>Bergabung dengan Kombel</h2>
+      <p>Ikuti diskusi, info webinar, dan berbagi praktik baik bersama guru SMKN 12 Surabaya.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="wa-card">
+        <h3>💬 Grup WhatsApp Kombel</h3>
+        <p>Saluran utama komunikasi Komunitas Belajar SMKN 12 Surabaya — info kegiatan, webinar, dan berbagi karya guru.</p>
+        <a class="btn btn-wa" id="waLink" href="https://chat.whatsapp.com/B6T5h6wit8n5HrwubgV7jt" target="_blank" rel="noopener">Gabung Grup WhatsApp</a>
+      </div>
+      <div class="card">
+        <div class="ic">🏫</div>
+        <h3>SMK Negeri 12 Surabaya</h3>
+        <p id="contactText">[Alamat sekolah] — Komunitas Belajar guru SMKN 12 Surabaya. Email: [email kombel/sekolah]</p>
+        <a class="more" href="#profil">Tentang Kombel →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>Kombel SMKN 12 Surabaya</h4>
+        <p>Komunitas Belajar SMK Negeri 12 Surabaya — Kurikulum Merdeka, Merdeka Belajar, Merdeka Mengajar. KSRG Kandidat Sekolah Rujukan Google.</p>
+      </div>
+      <div>
+        <h4>Menu</h4>
+        <ul>
+          <li><a href="#beranda">Beranda</a></li>
+          <li><a href="#profil">Profil</a></li>
+          <li><a href="#ksrg">KSRG</a></li>
+          <li><a href="#webinar">Webinar</a></li>
+          <li><a href="#berita">Berita</a></li>
+          <li><a href="#galeri">Galeri</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Terhubung</h4>
+        <ul>
+          <li><a href="https://chat.whatsapp.com/B6T5h6wit8n5HrwubgV7jt" target="_blank" rel="noopener">Grup WhatsApp Kombel</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© <span id="year"></span> Kombel SMKN 12 Surabaya</span>
+      <button class="admin-link" id="openAdmin">🔐 Admin Website</button>
+    </div>
+  </div>
+</footer>
+
+<button class="chat-fab" id="chatFab">💬 Tanya Kombel</button>
+<div class="chat-box" id="chatBox" role="dialog" aria-label="Tanya Kombel">
+  <div class="chat-head"><b>💬 Tanya Kombel</b><button id="chatClose" aria-label="Tutup chat">✕</button></div>
+  <div class="chat-body" id="chatBody"></div>
+  <div class="quick" id="chatQuick"></div>
+  <div class="chat-in">
+    <input id="chatInput" type="text" placeholder="Tulis pertanyaan…" autocomplete="off">
+    <button id="chatSend">Kirim</button>
+  </div>
+</div>
+
+<div class="overlay" id="adminOverlay">
+  <div class="panel" id="adminPanel"></div>
+</div>
+
+<script src="config.js"></script>
+<script>
+"use strict";
+const WA_GRUP = "https://chat.whatsapp.com/B6T5h6wit8n5HrwubgV7jt";
+const DEFAULTS = {
+  heroTitle: "Belajar Bersama, Tumbuh Bersama di SMKN 12 Surabaya",
+  heroSub: "Wadah guru SMK Negeri 12 Surabaya untuk berbagi praktik baik, berkolaborasi, dan mengembangkan pembelajaran yang berpihak pada murid.",
+  about: "Komunitas Belajar (Kombel) SMK Negeri 12 Surabaya adalah wadah kolaborasi guru untuk belajar bersama, berbagi praktik baik, dan meningkatkan kualitas pembelajaran dalam semangat Kurikulum Merdeka — Merdeka Belajar dan Merdeka Mengajar.",
+  ticker: "Selamat datang di Komunitas Belajar SMK Negeri 12 Surabaya — Kurikulum Merdeka • Merdeka Belajar • Merdeka Mengajar • KSRG Kandidat Sekolah Rujukan Google",
+  contact: "[Alamat sekolah] — Komunitas Belajar guru SMKN 12 Surabaya. Email: [email kombel/sekolah]",
+  wa: WA_GRUP,
+  webinar: [
+    {id:"w1", judul:"[Judul webinar 1]", tanggal:"[Tanggal webinar]", isi:"[Deskripsi singkat webinar — narasumber dan materi akan diumumkan melalui grup WhatsApp Kombel.]"},
+    {id:"w2", judul:"[Judul webinar 2]", tanggal:"[Tanggal webinar]", isi:"[Deskripsi singkat webinar — narasumber dan materi akan diumumkan melalui grup WhatsApp Kombel.]"},
+    {id:"w3", judul:"[Judul webinar 3]", tanggal:"[Tanggal webinar]", isi:"[Deskripsi singkat webinar — narasumber dan materi akan diumumkan melalui grup WhatsApp Kombel.]"}
+  ],
+  berita: [
+    {id:"b1", judul:"Bootcamp KSRG SMKN 12 Surabaya", tanggal:"13–15 Agustus 2024", isi:"SMKN 12 Surabaya mengikuti bootcamp Kandidat Sekolah Rujukan Google (KSRG) pada 13–15 Agustus 2024 sebagai bagian dari transformasi digital pembelajaran.", gambar:""},
+    {id:"b2", judul:"Sertifikat KSRG Diterima", tanggal:"23 Desember 2024", isi:"Sertifikat Kandidat Sekolah Rujukan Google diterima SMKN 12 Surabaya pada 23 Desember 2024.", gambar:""}
+  ],
+  galeri: []
+};
+const CFG = window.KOMBEL_CONFIG || {};
+const ONLINE = !!(CFG.supabaseUrl && CFG.supabaseAnonKey);
+const LS_KEY = "kombel-smkn12-content-v1";
+const DRAFT_KEY = "kombel-smkn12-draft-berita";
+let state = loadLocal();
+let session = null;
+let localAdmin = false;
+const LOCAL_PIN = "121212";
+
+function clone(o){ return JSON.parse(JSON.stringify(o)); }
+function loadLocal(){
+  try{
+    const raw = localStorage.getItem(LS_KEY);
+    if(raw){ const d = JSON.parse(raw); return Object.assign(clone(DEFAULTS), d); }
+  }catch(e){}
+  return clone(DEFAULTS);
+}
+function saveLocal(){ try{ localStorage.setItem(LS_KEY, JSON.stringify(state)); }catch(e){} }
+function esc(s){ return String(s==null?"":s).replace(/[&<>"']/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+function uid(){ return Date.now().toString(36) + Math.random().toString(36).slice(2,7); }
+
+function tickClock(){
+  const now = new Date();
+  const tgl = now.toLocaleDateString("id-ID",{timeZone:"Asia/Jakarta",weekday:"long",day:"numeric",month:"long",year:"numeric"});
+  const jam = now.toLocaleTimeString("id-ID",{timeZone:"Asia/Jakarta",hour:"2-digit",minute:"2-digit",second:"2-digit",hour12:false}).replace(/\./g,":");
+  document.getElementById("clock").textContent = "🕐 " + tgl + " • " + jam + " WIB";
+}
+tickClock(); setInterval(tickClock, 1000);
+document.getElementById("year").textContent = new Date().toLocaleDateString("id-ID",{timeZone:"Asia/Jakarta",year:"numeric"});
+
+const nav = document.getElementById("mainNav");
+document.getElementById("burger").addEventListener("click", ()=> nav.classList.toggle("open"));
+nav.querySelectorAll("a").forEach(a=> a.addEventListener("click", ()=> nav.classList.remove("open")));
+
+const slides = [...document.querySelectorAll(".slide")];
+const dotsBox = document.getElementById("dots");
+let cur = 0, slideTimer = null;
+slides.forEach((_,i)=>{
+  const d = document.createElement("button");
+  d.className = "dot" + (i===0?" on":""); d.setAttribute("aria-label","Slide "+(i+1));
+  d.addEventListener("click", ()=> goSlide(i, true));
+  dotsBox.appendChild(d);
+});
+function goSlide(i, manual){
+  cur = (i + slides.length) % slides.length;
+  slides.forEach((s,j)=> s.classList.toggle("on", j===cur));
+  [...dotsBox.children].forEach((d,j)=> d.classList.toggle("on", j===cur));
+  if(manual) restartSlider();
+}
+function restartSlider(){ clearInterval(slideTimer); slideTimer = setInterval(()=> goSlide(cur+1), 5500); }
+document.getElementById("prevSlide").addEventListener("click", ()=> goSlide(cur-1, true));
+document.getElementById("nextSlide").addEventListener("click", ()=> goSlide(cur+1, true));
+restartSlider();
+
+function render(){
+  document.getElementById("heroTitle").textContent = state.heroTitle;
+  document.getElementById("heroSub").textContent = state.heroSub;
+  document.getElementById("aboutText").textContent = state.about;
+  document.getElementById("tickerText").textContent = state.ticker;
+  document.getElementById("contactText").textContent = state.contact;
+  document.getElementById("waLink").href = state.wa || WA_GRUP;
+  const wg = document.getElementById("webinarGrid");
+  wg.innerHTML = (state.webinar||[]).length ? state.webinar.map(w=>
+    `<div class="card"><span class="date-badge">📅 ${esc(w.tanggal)}</span><h3>${esc(w.judul)}</h3><p>${esc(w.isi)}</p>
+     <a class="more" href="${esc(state.wa||WA_GRUP)}" target="_blank" rel="noopener">Info di Grup WhatsApp →</a></div>`).join("")
+    : `<div class="empty">Belum ada webinar. Info terbaru dibagikan di grup WhatsApp Kombel.</div>`;
+  const ng = document.getElementById("newsGrid");
+  ng.innerHTML = (state.berita||[]).length ? state.berita.map(b=>
+    `<div class="card">${b.gambar?`<img class="news-img" src="${esc(b.gambar)}" alt="${esc(b.judul)}" loading="lazy">`:""}
+     <span class="date-badge">🗓️ ${esc(b.tanggal)}</span><h3>${esc(b.judul)}</h3><p>${esc(b.isi)}</p></div>`).join("")
+    : `<div class="empty">Belum ada berita.</div>`;
+  const gg = document.getElementById("galGrid");
+  gg.innerHTML = (state.galeri||[]).length ? state.galeri.map(g=>
+    `<div class="card gal-card"><img class="gal-img" src="${esc(g.gambar)}" alt="${esc(g.judul)}" loading="lazy"><p>${esc(g.judul)}</p></div>`).join("")
+    : `<div class="empty">Foto kegiatan akan ditampilkan di sini. [Galeri masih kosong]</div>`;
+}
+render();
+
+async function api(path, opts){
+  opts = opts || {};
+  const headers = Object.assign({"apikey":CFG.supabaseAnonKey,"Content-Type":"application/json"}, opts.headers||{});
+  headers["Authorization"] = "Bearer " + ((session && session.access_token) || CFG.supabaseAnonKey);
+  const res = await fetch(CFG.supabaseUrl.replace(/\/$/,"") + path, Object.assign({}, opts, {headers}));
+  const text = await res.text();
+  let data = null; try{ data = text ? JSON.parse(text) : null; }catch(e){ data = text; }
+  if(!res.ok) throw new Error((data && (data.message||data.error_description||data.msg)) || ("Gagal ("+res.status+")"));
+  return data;
+}
+async function loadOnline(){
+  if(!ONLINE) return;
+  try{
+    const rows = await api("/rest/v1/kombel_site_content?id=eq.main&select=data");
+    if(rows && rows[0] && rows[0].data && Object.keys(rows[0].data).length){
+      state = Object.assign(clone(DEFAULTS), rows[0].data);
+      saveLocal(); render();
+    }
+  }catch(e){}
+}
+async function saveOnline(){
+  if(!ONLINE || !session) return false;
+  await api("/rest/v1/kombel_site_content", {
+    method:"POST",
+    headers:{"Prefer":"resolution=merge-duplicates"},
+    body: JSON.stringify({id:"main", data:state, updated_at:new Date().toISOString()})
+  });
+  return true;
+}
+loadOnline();
+
+const chatBox = document.getElementById("chatBox");
+const chatBody = document.getElementById("chatBody");
+let chatOpened = false;
+const QUICK = ["Apa itu Kombel?","Apa itu KSRG?","Jurusan apa saja?","Webinar","Gabung grup WhatsApp"];
+function addMsg(text, who){
+  const d = document.createElement("div");
+  d.className = "msg " + who; d.innerHTML = text;
+  chatBody.appendChild(d); chatBody.scrollTop = chatBody.scrollHeight;
+}
+function botAnswer(q){
+  const s = q.toLowerCase();
+  if(/ksrg|google|rujukan/.test(s)) return "KSRG adalah <b>Kandidat Sekolah Rujukan Google</b>. SMKN 12 Surabaya mengikuti bootcamp KSRG pada <b>13–15 Agustus 2024</b> dan menerima sertifikatnya pada <b>23 Desember 2024</b>. Lihat menu <b>KSRG</b> untuk workshop, kelas digital, karya guru/siswa, dan dashboard alumni.";
+  if(/jurusan|karya guru/.test(s)) return "Karya guru Kombel berasal dari 9 jurusan/bidang: <b>Desain Interior, Produksi Film, DKV, Kriya Kulit, Seni Musik, Animasi, Informatika, Umum,</b> dan <b>Seni Lukis</b>.";
+  if(/webinar/.test(s)) return "Info webinar Kombel ada di menu <b>Webinar</b>. Jadwal dan pendaftaran terbaru dibagikan melalui <a href='"+WA_GRUP+"' target='_blank' rel='noopener'>grup WhatsApp Kombel</a>.";
+  if(/whatsapp|wa|grup|gabung|join/.test(s)) return "Silakan gabung grup WhatsApp Kombel SMKN 12 Surabaya di sini: <a href='"+WA_GRUP+"' target='_blank' rel='noopener'>chat.whatsapp.com</a> 💬";
+  if(/chromebook|kelas digital/.test(s)) return "Kombel mendukung <b>Kelas Digital</b> dan <b>Kelas Digital Chromebook</b> untuk pembelajaran aktif dan kolaboratif berbasis teknologi Google. Detailnya di menu <b>KSRG</b>.";
+  if(/alumni/.test(s)) return "<b>Dashboard Alumni</b> SMKN 12 Surabaya ada di menu <b>KSRG</b>. [Tautan dashboard menyusul]";
+  if(/merdeka|kurikulum/.test(s)) return "Kombel berlandaskan <b>Kurikulum Merdeka</b> — semangat <b>Merdeka Belajar</b> dan <b>Merdeka Mengajar</b> untuk pembelajaran yang berpihak pada murid.";
+  if(/kombel|komunitas|apa itu|tentang/.test(s)) return "<b>Kombel</b> adalah Komunitas Belajar guru SMK Negeri 12 Surabaya — wadah berbagi praktik baik, kolaborasi antarjurusan, webinar, dan pengembangan pembelajaran digital. Lihat menu <b>Profil</b>.";
+  if(/kontak|alamat|email|telepon/.test(s)) return "Kontak Kombel: " + esc(state.contact) + "<br>Grup WhatsApp: <a href='"+WA_GRUP+"' target='_blank' rel='noopener'>gabung di sini</a>.";
+  if(/halo|hai|assalamu|selamat/.test(s)) return "Halo! 👋 Saya Tanya Kombel. Silakan tanya tentang Kombel, KSRG, webinar, jurusan, atau grup WhatsApp.";
+  return "Maaf, saya belum bisa menjawab itu. Coba tanya tentang <b>Kombel, KSRG, webinar, jurusan,</b> atau <b>grup WhatsApp</b> — atau tanyakan langsung di <a href='"+WA_GRUP+"' target='_blank' rel='noopener'>grup WhatsApp Kombel</a>.";
+}
+function askChat(q){
+  if(!q.trim()) return;
+  addMsg(esc(q), "me");
+  setTimeout(()=> addMsg(botAnswer(q), "bot"), 350);
+}
+document.getElementById("chatFab").addEventListener("click", ()=>{
+  chatBox.classList.toggle("open");
+  if(chatBox.classList.contains("open") && !chatOpened){
+    chatOpened = true;
+    addMsg("Halo! 👋 Saya <b>Tanya Kombel</b>. Tanya apa saja tentang Komunitas Belajar SMKN 12 Surabaya.", "bot");
+    const qk = document.getElementById("chatQuick");
+    QUICK.forEach(q=>{
+      const b = document.createElement("button"); b.textContent = q;
+      b.addEventListener("click", ()=> askChat(q));
+      qk.appendChild(b);
+    });
+  }
+});
+document.getElementById("chatClose").addEventListener("click", ()=> chatBox.classList.remove("open"));
+document.getElementById("chatSend").addEventListener("click", ()=>{
+  const inp = document.getElementById("chatInput"); askChat(inp.value); inp.value = "";
+});
+document.getElementById("chatInput").addEventListener("keydown", e=>{
+  if(e.key === "Enter"){ askChat(e.target.value); e.target.value = ""; }
+});
+/* ================= Admin ================= */
+const overlay = document.getElementById("adminOverlay");
+const panel = document.getElementById("adminPanel");
+let editId = {berita:null, galeri:null, webinar:null};
+
+function openOverlay(){ overlay.classList.add("open"); }
+function closeOverlay(){ overlay.classList.remove("open"); }
+overlay.addEventListener("click", e=>{ if(e.target === overlay) closeOverlay(); });
+
+function alertBox(id){ return `<div class="alert" id="${id}"></div>`; }
+function showAlert(id, msg, kind){
+  const el = document.getElementById(id);
+  if(el){ el.className = "alert " + (kind||"err"); el.textContent = msg; }
+}
+
+document.getElementById("openAdmin").addEventListener("click", ()=>{
+  openOverlay();
+  if(session || localAdmin) showDashboard();
+  else showLogin();
+});
+
+function showLogin(msg){
+  panel.innerHTML = `
+  <div class="login-card">
+    <h2>🔐 Admin Kombel</h2>
+    <p class="sub2">${ONLINE ? "Masuk dengan email + password admin. Mode: terhubung online." : "Mode lokal: masuk dengan PIN admin. Perubahan tersimpan di browser ini saja."}</p>
+    ${alertBox("loginAlert")}
+    ${ONLINE ? `
+    <label class="f">Email Admin</label>
+    <input class="f" id="loginEmail" type="email" placeholder="admin@kombel-smkn12sby" autocomplete="username">
+    <label class="f">Password</label>
+    <input class="f" id="loginPass" type="password" placeholder="Password admin" autocomplete="current-password">
+    <div class="btn-row"><button class="btn btn-blue" id="doLogin" style="flex:1">Masuk Dashboard</button></div>
+    <div class="btn-row"><button class="mini blue" id="doReset">Lupa password? Kirim link reset</button></div>`
+    : `
+    <label class="f">PIN Admin</label>
+    <input class="f" id="loginPin" type="password" inputmode="numeric" placeholder="PIN admin">
+    <div class="btn-row"><button class="btn btn-blue" id="doPin" style="flex:1">Masuk Dashboard</button></div>`}
+    <div class="btn-row"><button class="mini del" id="closeLogin">Tutup</button></div>
+  </div>`;
+  document.getElementById("closeLogin").addEventListener("click", closeOverlay);
+  if(msg) showAlert("loginAlert", msg, "ok");
+  if(ONLINE){
+    document.getElementById("doLogin").addEventListener("click", doLogin);
+    document.getElementById("loginPass").addEventListener("keydown", e=>{ if(e.key==="Enter") doLogin(); });
+    document.getElementById("doReset").addEventListener("click", doReset);
+  }else{
+    const go = ()=>{
+      if(document.getElementById("loginPin").value === LOCAL_PIN){ localAdmin = true; showDashboard(); }
+      else showAlert("loginAlert", "PIN salah. Coba lagi.");
+    };
+    document.getElementById("doPin").addEventListener("click", go);
+    document.getElementById("loginPin").addEventListener("keydown", e=>{ if(e.key==="Enter") go(); });
+  }
+}
+
+async function doLogin(){
+  const email = document.getElementById("loginEmail").value.trim();
+  const pass = document.getElementById("loginPass").value;
+  if(!email || !pass){ showAlert("loginAlert","Isi email dan password dulu."); return; }
+  try{
+    const data = await api("/auth/v1/token?grant_type=password", {method:"POST", body:JSON.stringify({email, password:pass})});
+    session = {access_token:data.access_token, email:(data.user && data.user.email) || email};
+    sessionStorage.setItem("kombel-session", JSON.stringify(session));
+    const admins = await api("/rest/v1/kombel_admin_users?select=email");
+    if(!admins.some(a=> (a.email||"").toLowerCase() === session.email.toLowerCase())){
+      session = null; sessionStorage.removeItem("kombel-session");
+      showAlert("loginAlert","Akun ini belum terdaftar sebagai admin Kombel.");
+      return;
+    }
+    await loadOnline();
+    showDashboard();
+  }catch(e){ showAlert("loginAlert", "Login gagal. Periksa email/password admin."); }
+}
+
+async function doReset(){
+  const email = document.getElementById("loginEmail").value.trim();
+  if(!email){ showAlert("loginAlert","Isi email admin dulu, lalu klik kirim link reset."); return; }
+  try{
+    await api("/auth/v1/recover", {method:"POST", body:JSON.stringify({email, redirect_to:location.origin + location.pathname})});
+    showAlert("loginAlert","Link reset password sudah dikirim ke email. Buka link paling baru.", "ok");
+  }catch(e){ showAlert("loginAlert","Gagal mengirim link reset. Coba lagi nanti."); }
+}
+
+async function doLogout(){
+  if(session){
+    try{ await api("/auth/v1/logout", {method:"POST"}); }catch(e){}
+  }
+  session = null; localAdmin = false;
+  sessionStorage.removeItem("kombel-session");
+  showLogin("Sudah keluar dari admin.");
+}
+
+/* --- Recovery: link reset password --- */
+(function checkRecovery(){
+  const hash = location.hash.startsWith("#") ? location.hash.slice(1) : "";
+  const params = new URLSearchParams(hash);
+  const token = params.get("access_token");
+  if(!ONLINE || !token || params.get("type") !== "recovery") return;
+  openOverlay();
+  panel.innerHTML = `
+  <div class="login-card">
+    <h2>🔑 Buat Password Baru</h2>
+    <p class="sub2">Buat password baru untuk akun admin Kombel (minimal 8 karakter).</p>
+    ${alertBox("recAlert")}
+    <label class="f">Password Baru</label>
+    <input class="f" id="recPass" type="password" autocomplete="new-password">
+    <label class="f">Ulangi Password Baru</label>
+    <input class="f" id="recPass2" type="password" autocomplete="new-password">
+    <div class="btn-row"><button class="btn btn-blue" id="doRec" style="flex:1">Simpan Password Baru</button></div>
+    <div class="btn-row"><button class="mini blue" id="backLogin">Kembali ke Login</button></div>
+  </div>`;
+  document.getElementById("backLogin").addEventListener("click", ()=>{
+    history.replaceState(null,"",location.pathname); showLogin();
+  });
+  document.getElementById("doRec").addEventListener("click", async ()=>{
+    const p1 = document.getElementById("recPass").value;
+    const p2 = document.getElementById("recPass2").value;
+    if(p1.length < 8){ showAlert("recAlert","Password minimal 8 karakter."); return; }
+    if(p1 !== p2){ showAlert("recAlert","Password tidak sama. Ulangi."); return; }
+    try{
+      session = {access_token:token, email:""};
+      const user = await api("/auth/v1/user", {method:"PUT", body:JSON.stringify({password:p1})});
+      session.email = (user && user.email) || "";
+      sessionStorage.setItem("kombel-session", JSON.stringify(session));
+      history.replaceState(null,"",location.pathname);
+      await loadOnline();
+      showDashboard();
+    }catch(e){
+      session = null;
+      showAlert("recAlert","Link reset sudah kedaluwarsa atau sudah dipakai. Minta link baru dari halaman login.");
+    }
+  });
+})();
+
+/* --- Dashboard --- */
+function showDashboard(){
+  panel.innerHTML = `
+  <div class="admin-top">
+    <div>
+      <h2>Panel Admin Kombel</h2>
+      <p class="sub2" style="margin:0">${session ? "Login sebagai <b>"+esc(session.email)+"</b> • Mode online" : "Mode lokal (PIN) — perubahan hanya di browser ini"}</p>
+    </div>
+    <div class="btn-row" style="margin:0">
+      <button class="mini edit" id="closeDash">Tutup</button>
+      <button class="mini del" id="logoutBtn">🚪 Keluar Admin</button>
+    </div>
+  </div>
+  ${alertBox("dashAlert")}
+  <div class="tabs" id="adminTabs">
+    <button data-tab="berita" class="on">📰 Berita</button>
+    <button data-tab="galeri">🖼️ Galeri</button>
+    <button data-tab="webinar">🎥 Webinar</button>
+    <button data-tab="teks">✏️ Teks</button>
+    <button data-tab="admin">👤 Admin</button>
+    <button data-tab="data">💾 Data</button>
+  </div>
+  <div class="tabpane on" id="pane-berita"></div>
+  <div class="tabpane" id="pane-galeri"></div>
+  <div class="tabpane" id="pane-webinar"></div>
+  <div class="tabpane" id="pane-teks"></div>
+  <div class="tabpane" id="pane-admin"></div>
+  <div class="tabpane" id="pane-data"></div>`;
+  document.getElementById("closeDash").addEventListener("click", closeOverlay);
+  document.getElementById("logoutBtn").addEventListener("click", doLogout);
+  document.querySelectorAll("#adminTabs button").forEach(b=>{
+    b.addEventListener("click", ()=>{
+      document.querySelectorAll("#adminTabs button").forEach(x=>x.classList.remove("on"));
+      document.querySelectorAll(".tabpane").forEach(x=>x.classList.remove("on"));
+      b.classList.add("on");
+      document.getElementById("pane-"+b.dataset.tab).classList.add("on");
+    });
+  });
+  renderBeritaPane(); renderGaleriPane(); renderWebinarPane();
+  renderTeksPane(); renderAdminPane(); renderDataPane();
+}
+
+async function persist(msg){
+  saveLocal(); render();
+  if(ONLINE && session){
+    try{ await saveOnline(); showAlert("dashAlert", (msg||"Tersimpan") + " dan terbit online untuk semua pengunjung.", "ok"); }
+    catch(e){ showAlert("dashAlert", "Tersimpan di browser ini, tapi gagal terbit online: " + e.message, "info"); }
+  }else{
+    showAlert("dashAlert", (msg||"Tersimpan") + " di browser ini (mode lokal).", "info");
+  }
+}
+
+function listRows(items, kind){
+  if(!items.length) return `<div class="empty">Belum ada data.</div>`;
+  return items.map(it=>`
+    <div class="row-item">
+      <div><b>${esc(it.judul)}</b><small>${esc(it.tanggal||"")}</small></div>
+      <div class="btn-row" style="margin:0">
+        <button class="mini edit" data-edit="${kind}:${it.id}">Edit</button>
+        <button class="mini del" data-del="${kind}:${it.id}">Hapus</button>
+      </div>
+    </div>`).join("");
+}
+function bindListButtons(pane, onEdit, onDel){
+  pane.querySelectorAll("[data-edit]").forEach(b=> b.addEventListener("click", ()=> onEdit(b.dataset.edit.split(":")[1])));
+  pane.querySelectorAll("[data-del]").forEach(b=> b.addEventListener("click", ()=> onDel(b.dataset.del.split(":")[1])));
+}
+
+/* --- Berita (auto-draf) --- */
+function renderBeritaPane(){
+  const pane = document.getElementById("pane-berita");
+  const draft = (()=>{ try{ return JSON.parse(localStorage.getItem(DRAFT_KEY)||"null"); }catch(e){ return null; } })();
+  const cur = editId.berita ? state.berita.find(b=>b.id===editId.berita) : (draft || {});
+  pane.innerHTML = `
+    <h3 style="color:var(--blue-dark)">${editId.berita ? "Edit Berita" : "Tambah Berita"}</h3>
+    ${!editId.berita && draft ? `<div class="alert info">Draf otomatis ditemukan dan dimuat kembali — tulisan tidak hilang.</div>` : ""}
+    <label class="f">Judul</label><input class="f" id="bJudul" value="${esc(cur.judul||"")}">
+    <label class="f">Tanggal (teks bebas, mis. 1 Januari 2027)</label><input class="f" id="bTanggal" value="${esc(cur.tanggal||"")}">
+    <label class="f">Isi Berita</label><textarea class="f" id="bIsi">${esc(cur.isi||"")}</textarea>
+    <label class="f">Gambar (URL, atau unggah di bawah)</label><input class="f" id="bGambar" value="${esc(cur.gambar||"")}" placeholder="https://…">
+    <label class="f">Unggah Gambar</label><input class="f" id="bFile" type="file" accept="image/*">
+    <div class="btn-row">
+      <button class="btn btn-blue" id="bSave">${editId.berita ? "Simpan Perubahan" : "Terbitkan Berita"}</button>
+      ${editId.berita ? `<button class="mini edit" id="bCancel">Batal Edit</button>` : `<button class="mini del" id="bDraftDel">Hapus Draf</button>`}
+    </div>
+    <h3 style="color:var(--blue-dark);margin:26px 0 12px">Daftar Berita</h3>
+    ${listRows(state.berita, "berita")}`;
+  const saveDraft = ()=>{
+    if(editId.berita) return;
+    const d = {judul:val("bJudul"), tanggal:val("bTanggal"), isi:val("bIsi"), gambar:val("bGambar")};
+    try{ localStorage.setItem(DRAFT_KEY, JSON.stringify(d)); }catch(e){}
+  };
+  ["bJudul","bTanggal","bIsi","bGambar"].forEach(id=> document.getElementById(id).addEventListener("input", saveDraft));
+  document.getElementById("bFile").addEventListener("change", async e=>{
+    const url = await handleImage(e.target.files[0]);
+    if(url){ document.getElementById("bGambar").value = url; saveDraft(); }
+  });
+  document.getElementById("bSave").addEventListener("click", async ()=>{
+    const item = {judul:val("bJudul").trim(), tanggal:val("bTanggal").trim(), isi:val("bIsi").trim(), gambar:val("bGambar").trim()};
+    if(!item.judul){ showAlert("dashAlert","Judul berita wajib diisi."); return; }
+    if(editId.berita){
+      const i = state.berita.findIndex(b=>b.id===editId.berita);
+      state.berita[i] = Object.assign({}, state.berita[i], item);
+      editId.berita = null;
+    }else{
+      state.berita.unshift(Object.assign({id:uid()}, item));
+      localStorage.removeItem(DRAFT_KEY);
+    }
+    await persist("Berita tersimpan");
+    renderBeritaPane();
+  });
+  const cancel = document.getElementById("bCancel");
+  if(cancel) cancel.addEventListener("click", ()=>{ editId.berita = null; renderBeritaPane(); });
+  const dd = document.getElementById("bDraftDel");
+  if(dd) dd.addEventListener("click", ()=>{ localStorage.removeItem(DRAFT_KEY); renderBeritaPane(); showAlert("dashAlert","Draf dihapus.","ok"); });
+  bindListButtons(pane,
+    id=>{ editId.berita = id; renderBeritaPane(); },
+    async id=>{ if(confirm("Hapus berita ini?")){ state.berita = state.berita.filter(b=>b.id!==id); await persist("Berita dihapus"); renderBeritaPane(); } });
+}
+function val(id){ return document.getElementById(id).value; }
+
+/* --- Galeri --- */
+function renderGaleriPane(){
+  const pane = document.getElementById("pane-galeri");
+  const cur = editId.galeri ? state.galeri.find(g=>g.id===editId.galeri) : {};
+  pane.innerHTML = `
+    <h3 style="color:var(--blue-dark)">${editId.galeri ? "Edit Foto" : "Tambah Foto"}</h3>
+    <label class="f">Keterangan Foto</label><input class="f" id="gJudul" value="${esc(cur.judul||"")}">
+    <label class="f">Gambar (URL, atau unggah di bawah)</label><input class="f" id="gGambar" value="${esc(cur.gambar||"")}" placeholder="https://…">
+    <label class="f">Unggah Gambar</label><input class="f" id="gFile" type="file" accept="image/*">
+    ${cur.gambar ? `<div style="margin-top:12px"><img class="thumb" src="${esc(cur.gambar)}" alt=""></div>` : ""}
+    <div class="btn-row">
+      <button class="btn btn-blue" id="gSave">${editId.galeri ? "Simpan Perubahan" : "Tambah Foto"}</button>
+      ${editId.galeri ? `<button class="mini edit" id="gCancel">Batal Edit</button>` : ""}
+    </div>
+    <h3 style="color:var(--blue-dark);margin:26px 0 12px">Daftar Foto</h3>
+    ${state.galeri.length ? state.galeri.map(g=>`
+      <div class="row-item">
+        <div style="display:flex;gap:12px;align-items:center"><img class="thumb" src="${esc(g.gambar)}" alt=""><b>${esc(g.judul)}</b></div>
+        <div class="btn-row" style="margin:0">
+          <button class="mini edit" data-edit="galeri:${g.id}">Edit</button>
+          <button class="mini del" data-del="galeri:${g.id}">Hapus</button>
+        </div>
+      </div>`).join("") : `<div class="empty">Belum ada foto.</div>`}`;
+  document.getElementById("gFile").addEventListener("change", async e=>{
+    const url = await handleImage(e.target.files[0]);
+    if(url) document.getElementById("gGambar").value = url;
+  });
+  document.getElementById("gSave").addEventListener("click", async ()=>{
+    const item = {judul:val("gJudul").trim(), gambar:val("gGambar").trim()};
+    if(!item.gambar){ showAlert("dashAlert","Gambar wajib diisi/diunggah."); return; }
+    if(editId.galeri){
+      const i = state.galeri.findIndex(g=>g.id===editId.galeri);
+      state.galeri[i] = Object.assign({}, state.galeri[i], item);
+      editId.galeri = null;
+    }else state.galeri.unshift(Object.assign({id:uid()}, item));
+    await persist("Foto tersimpan");
+    renderGaleriPane();
+  });
+  const cancel = document.getElementById("gCancel");
+  if(cancel) cancel.addEventListener("click", ()=>{ editId.galeri = null; renderGaleriPane(); });
+  bindListButtons(pane,
+    id=>{ editId.galeri = id; renderGaleriPane(); },
+    async id=>{ if(confirm("Hapus foto ini?")){ state.galeri = state.galeri.filter(g=>g.id!==id); await persist("Foto dihapus"); renderGaleriPane(); } });
+}
+
+/* --- Webinar --- */
+function renderWebinarPane(){
+  const pane = document.getElementById("pane-webinar");
+  const cur = editId.webinar ? state.webinar.find(w=>w.id===editId.webinar) : {};
+  pane.innerHTML = `
+    <h3 style="color:var(--blue-dark)">${editId.webinar ? "Edit Webinar" : "Tambah Webinar"}</h3>
+    <label class="f">Judul Webinar</label><input class="f" id="wJudul" value="${esc(cur.judul||"")}">
+    <label class="f">Tanggal (teks bebas)</label><input class="f" id="wTanggal" value="${esc(cur.tanggal||"")}">
+    <label class="f">Deskripsi</label><textarea class="f" id="wIsi">${esc(cur.isi||"")}</textarea>
+    <div class="btn-row">
+      <button class="btn btn-blue" id="wSave">${editId.webinar ? "Simpan Perubahan" : "Tambah Webinar"}</button>
+      ${editId.webinar ? `<button class="mini edit" id="wCancel">Batal Edit</button>` : ""}
+    </div>
+    <h3 style="color:var(--blue-dark);margin:26px 0 12px">Daftar Webinar</h3>
+    ${listRows(state.webinar, "webinar")}`;
+  document.getElementById("wSave").addEventListener("click", async ()=>{
+    const item = {judul:val("wJudul").trim(), tanggal:val("wTanggal").trim(), isi:val("wIsi").trim()};
+    if(!item.judul){ showAlert("dashAlert","Judul webinar wajib diisi."); return; }
+    if(editId.webinar){
+      const i = state.webinar.findIndex(w=>w.id===editId.webinar);
+      state.webinar[i] = Object.assign({}, state.webinar[i], item);
+      editId.webinar = null;
+    }else state.webinar.unshift(Object.assign({id:uid()}, item));
+    await persist("Webinar tersimpan");
+    renderWebinarPane();
+  });
+  const cancel = document.getElementById("wCancel");
+  if(cancel) cancel.addEventListener("click", ()=>{ editId.webinar = null; renderWebinarPane(); });
+  bindListButtons(pane,
+    id=>{ editId.webinar = id; renderWebinarPane(); },
+    async id=>{ if(confirm("Hapus webinar ini?")){ state.webinar = state.webinar.filter(w=>w.id!==id); await persist("Webinar dihapus"); renderWebinarPane(); } });
+}
+
+/* --- Teks --- */
+function renderTeksPane(){
+  const pane = document.getElementById("pane-teks");
+  pane.innerHTML = `
+    <h3 style="color:var(--blue-dark)">Teks Website</h3>
+    <label class="f">Judul Utama (Beranda)</label><input class="f" id="tHeroTitle" value="${esc(state.heroTitle)}">
+    <label class="f">Subjudul Beranda</label><textarea class="f" id="tHeroSub">${esc(state.heroSub)}</textarea>
+    <label class="f">Tentang Kombel (Profil)</label><textarea class="f" id="tAbout">${esc(state.about)}</textarea>
+    <label class="f">Teks Berjalan (running text)</label><input class="f" id="tTicker" value="${esc(state.ticker)}">
+    <label class="f">Kontak (alamat/email)</label><textarea class="f" id="tContact">${esc(state.contact)}</textarea>
+    <label class="f">Link Grup WhatsApp</label><input class="f" id="tWa" value="${esc(state.wa||WA_GRUP)}">
+    <div class="btn-row"><button class="btn btn-blue" id="tSave">Simpan Teks</button></div>`;
+  document.getElementById("tSave").addEventListener("click", async ()=>{
+    state.heroTitle = val("tHeroTitle"); state.heroSub = val("tHeroSub");
+    state.about = val("tAbout"); state.ticker = val("tTicker");
+    state.contact = val("tContact"); state.wa = val("tWa").trim() || WA_GRUP;
+    await persist("Teks tersimpan");
+  });
+}
+
+/* --- Admin: tambah/hapus admin --- */
+async function renderAdminPane(){
+  const pane = document.getElementById("pane-admin");
+  if(!ONLINE || !session){
+    pane.innerHTML = `<div class="alert info">Kelola admin (tambah/hapus akun admin) hanya tersedia pada mode online. Mode lokal memakai PIN.</div>`;
+    return;
+  }
+  pane.innerHTML = `<p class="sub2">Memuat daftar admin…</p>`;
+  let admins = [];
+  try{ admins = await api("/rest/v1/kombel_admin_users?select=email,created_at&order=created_at"); }
+  catch(e){ pane.innerHTML = `<div class="alert err">Gagal memuat daftar admin: ${esc(e.message)}</div>`; return; }
+  pane.innerHTML = `
+    <h3 style="color:var(--blue-dark)">Daftar Admin</h3>
+    <div style="margin:14px 0">${admins.map(a=>`
+      <div class="row-item"><div><b>${esc(a.email)}</b></div>
+      ${a.email.toLowerCase() === session.email.toLowerCase()
+        ? `<span class="date-badge">Akun Anda</span>`
+        : `<button class="mini del" data-deladmin="${esc(a.email)}">Hapus</button>`}
+      </div>`).join("")}</div>
+    <h3 style="color:var(--blue-dark)">Tambah Admin Baru</h3>
+    <p class="sub2">Akun langsung dibuat dan bisa login. Syarat di server: pendaftaran pengguna baru aktif dan konfirmasi email mati.</p>
+    <label class="f">Email Admin Baru</label><input class="f" id="aEmail" type="email" placeholder="nama@email.com">
+    <label class="f">Password (minimal 6 karakter)</label><input class="f" id="aPass" type="password">
+    <div class="btn-row"><button class="btn btn-blue" id="aAdd">Tambah Admin</button></div>`;
+  pane.querySelectorAll("[data-deladmin]").forEach(b=> b.addEventListener("click", async ()=>{
+    if(!confirm("Hapus admin " + b.dataset.deladmin + "?")) return;
+    try{
+      await api("/rest/v1/kombel_admin_users?email=eq." + encodeURIComponent(b.dataset.deladmin), {method:"DELETE"});
+      showAlert("dashAlert","Admin dihapus.","ok"); renderAdminPane();
+    }catch(e){ showAlert("dashAlert","Gagal menghapus admin: " + e.message); }
+  }));
+  document.getElementById("aAdd").addEventListener("click", async ()=>{
+    const email = val("aEmail").trim(), pass = val("aPass");
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){ showAlert("dashAlert","Email tidak valid."); return; }
+    if(pass.length < 6){ showAlert("dashAlert","Password minimal 6 karakter."); return; }
+    try{
+      // Daftar akun baru tanpa mengganggu sesi admin saat ini
+      const res = await fetch(CFG.supabaseUrl.replace(/\/$/,"") + "/auth/v1/signup", {
+        method:"POST",
+        headers:{"apikey":CFG.supabaseAnonKey,"Content-Type":"application/json"},
+        body:JSON.stringify({email, password:pass})
+      });
+      const data = await res.json().catch(()=>null);
+      if(!res.ok) throw new Error((data && (data.message||data.msg)) || "Pendaftaran akun gagal");
+      await api("/rest/v1/kombel_admin_users", {method:"POST", headers:{"Prefer":"resolution=merge-duplicates"}, body:JSON.stringify({email})});
+      showAlert("dashAlert","Admin " + email + " berhasil ditambahkan dan bisa langsung login.","ok");
+      renderAdminPane();
+    }catch(e){ showAlert("dashAlert","Gagal menambah admin: " + e.message); }
+  });
+}
+
+/* --- Data: ekspor/impor/reset/keluar --- */
+function renderDataPane(){
+  const pane = document.getElementById("pane-data");
+  pane.innerHTML = `
+    <h3 style="color:var(--blue-dark)">Cadangan & Data</h3>
+    <p class="sub2">Unduh cadangan konten (berita, galeri, webinar, teks) sebagai file JSON, atau pulihkan dari cadangan.</p>
+    <div class="btn-row">
+      <button class="btn btn-blue" id="dExport">⬇️ Unduh Cadangan JSON</button>
+      <label class="btn btn-line" style="cursor:pointer">⬆️ Pulihkan dari JSON<input type="file" id="dImport" accept=".json,application/json" hidden></label>
+      <button class="mini del" id="dReset">Reset ke Bawaan</button>
+    </div>
+    <div class="btn-row" style="margin-top:30px">
+      <button class="btn btn-yellow" id="dLogout">🚪 Keluar Admin</button>
+    </div>`;
+  document.getElementById("dLogout").addEventListener("click", doLogout);
+  document.getElementById("dExport").addEventListener("click", ()=>{
+    const blob = new Blob([JSON.stringify(state,null,2)], {type:"application/json"});
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob); a.download = "cadangan-kombel-smkn12.json"; a.click();
+    URL.revokeObjectURL(a.href);
+  });
+  document.getElementById("dImport").addEventListener("change", e=>{
+    const f = e.target.files[0]; if(!f) return;
+    const r = new FileReader();
+    r.onload = async ()=>{
+      try{
+        const d = JSON.parse(r.result);
+        state = Object.assign(clone(DEFAULTS), d);
+        await persist("Cadangan dipulihkan");
+        showDashboard();
+      }catch(err){ showAlert("dashAlert","File cadangan tidak valid."); }
+    };
+    r.readAsText(f);
+  });
+  document.getElementById("dReset").addEventListener("click", async ()=>{
+    if(!confirm("Reset semua konten ke bawaan? Berita/galeri/webinar hasil edit akan hilang.")) return;
+    state = clone(DEFAULTS);
+    await persist("Konten direset ke bawaan");
+    showDashboard();
+  });
+}
+
+/* --- Unggah gambar: kompres maks 1200px --- */
+function handleImage(file){
+  return new Promise(resolve=>{
+    if(!file){ resolve(""); return; }
+    const img = new Image();
+    const url = URL.createObjectURL(file);
+    img.onload = async ()=>{
+      const scale = Math.min(1, 1200 / Math.max(img.width, img.height));
+      const canvas = document.createElement("canvas");
+      canvas.width = Math.round(img.width * scale);
+      canvas.height = Math.round(img.height * scale);
+      canvas.getContext("2d").drawImage(img, 0, 0, canvas.width, canvas.height);
+      URL.revokeObjectURL(url);
+      if(ONLINE && session){
+        try{
+          const blob = await new Promise(r=> canvas.toBlob(r, "image/jpeg", .85));
+          const name = uid() + ".jpg";
+          const res = await fetch(CFG.supabaseUrl.replace(/\/$/,"") + "/storage/v1/object/kombel-images/" + name, {
+            method:"POST",
+            headers:{"apikey":CFG.supabaseAnonKey,"Authorization":"Bearer " + session.access_token,"Content-Type":"image/jpeg"},
+            body:blob
+          });
+          if(!res.ok) throw new Error("unggah gagal");
+          resolve(CFG.supabaseUrl.replace(/\/$/,"") + "/storage/v1/object/public/kombel-images/" + name);
+          return;
+        }catch(e){ /* jatuh ke dataURL lokal */ }
+      }
+      resolve(canvas.toDataURL("image/jpeg", .82));
+    };
+    img.onerror = ()=>{ URL.revokeObjectURL(url); showAlert("dashAlert","Gambar tidak bisa dibaca."); resolve(""); };
+    img.src = url;
+  });
+}
+
+/* --- Pulihkan sesi online --- */
+(async function restoreSession(){
+  if(!ONLINE) return;
+  try{
+    const saved = JSON.parse(sessionStorage.getItem("kombel-session") || "null");
+    if(!saved || !saved.access_token) return;
+    session = saved;
+    const user = await api("/auth/v1/user");
+    session.email = (user && user.email) || saved.email;
+  }catch(e){ session = null; sessionStorage.removeItem("kombel-session"); }
+})();
+
+</script>
+</body>
+</html>
