@@ -284,7 +284,7 @@ nav.main a.active{background:var(--blue-soft);color:var(--blue-dark)}
 </div>
 
 <div class="photo-slider" id="photoSlider" aria-label="Slider foto Kombel">
-<img class="on" src="assets/hero-ditf.jpg" alt="Kegiatan SMKN 12 Surabaya"><img src="assets/jurusan-ditf.jpg" alt="Jurusan SMKN 12 Surabaya"><img src="assets/logo-kombel.jpg" alt="Logo Komunitas Belajar SMKN 12 Surabaya" style="object-fit:contain;background:#fff"><img src="assets/logo-smkn12.jpg" alt="Logo SMK Negeri 12 Surabaya" style="object-fit:contain;background:#fff">
+<img class="on" src="https://lh3.googleusercontent.com/pw/AP1GczM1QaNvo6RchFHu3oUHP5z2_urWZTCqISFnVfCWK9vEh4b7wCgZ6mZC7hYP_HaYdA0thcLe6cEtYkeXU83EUVz8TA_o7tiXPvHRJBkcclb3JnMXGLVBEkxZfZpO7C6iRmOWtufNxfB60Mek4Uiog49ckQ=w1600" alt="Workshop KSRG — foto bersama peserta"><img src="https://lh3.googleusercontent.com/pw/AP1GczPah3DpPcYo9vAcWyW--rzInZfdCVfvp-BLz16UtqwzTPPidAohmJccIOUw6kvRAGfmW79ZLQuoEOe-6lKJSQjDQyctTJq4wpg6mBQ43Tw2Ru5NQiN0tHZvYEKrpzQWed_KPwd4bje1PnDvqAo3Fe5iGA=w1600" alt="Workshop KSRG — bootcamp SMKN 12 Surabaya"><img src="https://lh3.googleusercontent.com/pw/AP1GczMMN00Kr7eCLr-gXELoCV4negoDMULgavqJO1ugyBQZU8ioJvU3q1IkBxVJs43MyHYnqOOncKjecBTDyzkODQ5KSWRTd-BRnuEs37A1gvdOacVdQ1LqZeiTnVz1So2fVXEpNxJdEdA9rVPzA_tMkHUK9g=w1600" alt="Workshop KSRG — peserta praktik dengan laptop"><img src="https://lh3.googleusercontent.com/pw/AP1GczNaXOjIv4mkTjqUbmxagO975o_7thTQTLqZ1uKXxuYX0B9QIUMB_4-P9W1jR2qdZa7WGz3guR0qIX6RPkZPBbiOsDcbtqegkyPS4eZyZtx55guJ6reX9LXM6gicS8JrbzdJ606RWxKzULDJZIEfamfWoQ=w1600" alt="Workshop KSRG — kolaborasi peserta"><img src="assets/hero-ditf.jpg" alt="Kegiatan SMKN 12 Surabaya"><img src="assets/jurusan-ditf.jpg" alt="Jurusan SMKN 12 Surabaya"><img src="assets/logo-kombel.jpg" alt="Logo Komunitas Belajar SMKN 12 Surabaya" style="object-fit:contain;background:#fff"><img src="assets/logo-smkn12.jpg" alt="Logo SMK Negeri 12 Surabaya" style="object-fit:contain;background:#fff">
 <div class="photo-cap" id="photoCap">Komunitas Belajar SMKN 12 Surabaya</div>
 <div class="hero-nav"><button class="arrow" id="prevPhoto" aria-label="Foto sebelumnya">‹</button><div class="dots" id="photoDots"></div><button class="arrow" id="nextPhoto" aria-label="Foto berikutnya">›</button></div></div>
 <div class="wrap">
@@ -461,9 +461,9 @@ nav.main a.active{background:var(--blue-soft);color:var(--blue-dark)}
   <div class="panel" id="adminPanel"></div>
 </div>
 
-<script src="config.js">
+<script src="config.js"></script><script>
 // Slider foto halaman muka
-(function(){const imgs=[...document.querySelectorAll('#photoSlider img')];const caps=['Komunitas Belajar SMKN 12 Surabaya','Seni dan Industri Kreatif','Logo Kombel SMKN 12 Surabaya','SMK Negeri 12 Surabaya'];let i=0,t;const dots=document.getElementById('photoDots');imgs.forEach((_,n)=>{const d=document.createElement('button');d.className='dot'+(n?'':' on');d.onclick=()=>show(n);dots.appendChild(d)});function show(n){i=(n+imgs.length)%imgs.length;imgs.forEach((x,k)=>x.classList.toggle('on',k===i));[...dots.children].forEach((x,k)=>x.classList.toggle('on',k===i));document.getElementById('photoCap').textContent=caps[i];clearInterval(t);t=setInterval(()=>show(i+1),4500)}document.getElementById('prevPhoto').onclick=()=>show(i-1);document.getElementById('nextPhoto').onclick=()=>show(i+1);show(0)})();
+(function(){const imgs=[...document.querySelectorAll('#photoSlider img')];const caps=['Workshop KSRG — Foto Bersama Peserta','Workshop KSRG — Bootcamp SMKN 12 Surabaya','Workshop KSRG — Peserta Praktik dengan Laptop','Workshop KSRG — Kolaborasi Peserta','Komunitas Belajar SMKN 12 Surabaya','Seni dan Industri Kreatif','Logo Kombel SMKN 12 Surabaya','SMK Negeri 12 Surabaya'];let i=0,t;const dots=document.getElementById('photoDots');imgs.forEach((_,n)=>{const d=document.createElement('button');d.className='dot'+(n?'':' on');d.onclick=()=>show(n);dots.appendChild(d)});function show(n){i=(n+imgs.length)%imgs.length;imgs.forEach((x,k)=>x.classList.toggle('on',k===i));[...dots.children].forEach((x,k)=>x.classList.toggle('on',k===i));document.getElementById('photoCap').textContent=caps[i];clearInterval(t);t=setInterval(()=>show(i+1),4500)}document.getElementById('prevPhoto').onclick=()=>show(i-1);document.getElementById('nextPhoto').onclick=()=>show(i+1);show(0)})();
 </script>
 <script>
 "use strict";
@@ -484,7 +484,7 @@ const DEFAULTS = {
     {id:"b1", judul:"Bootcamp KSRG SMKN 12 Surabaya", tanggal:"13–15 Agustus 2024", isi:"SMKN 12 Surabaya mengikuti bootcamp Kandidat Sekolah Rujukan Google (KSRG) pada 13–15 Agustus 2024 sebagai bagian dari transformasi digital pembelajaran.", gambar:""},
     {id:"b2", judul:"Sertifikat KSRG Diterima", tanggal:"23 Desember 2024", isi:"Sertifikat Kandidat Sekolah Rujukan Google diterima SMKN 12 Surabaya pada 23 Desember 2024.", gambar:""}
   ],
-  galeri: []
+  galeri: [{id:"g-ksrg-1",judul:"Workshop KSRG — Foto Bersama Peserta",gambar:"https://lh3.googleusercontent.com/pw/AP1GczM1QaNvo6RchFHu3oUHP5z2_urWZTCqISFnVfCWK9vEh4b7wCgZ6mZC7hYP_HaYdA0thcLe6cEtYkeXU83EUVz8TA_o7tiXPvHRJBkcclb3JnMXGLVBEkxZfZpO7C6iRmOWtufNxfB60Mek4Uiog49ckQ=w1200"},{id:"g-ksrg-2",judul:"Workshop KSRG — Bootcamp SMKN 12 Surabaya",gambar:"https://lh3.googleusercontent.com/pw/AP1GczPah3DpPcYo9vAcWyW--rzInZfdCVfvp-BLz16UtqwzTPPidAohmJccIOUw6kvRAGfmW79ZLQuoEOe-6lKJSQjDQyctTJq4wpg6mBQ43Tw2Ru5NQiN0tHZvYEKrpzQWed_KPwd4bje1PnDvqAo3Fe5iGA=w1200"},{id:"g-ksrg-3",judul:"Workshop KSRG — Peserta Praktik dengan Laptop",gambar:"https://lh3.googleusercontent.com/pw/AP1GczMMN00Kr7eCLr-gXELoCV4negoDMULgavqJO1ugyBQZU8ioJvU3q1IkBxVJs43MyHYnqOOncKjecBTDyzkODQ5KSWRTd-BRnuEs37A1gvdOacVdQ1LqZeiTnVz1So2fVXEpNxJdEdA9rVPzA_tMkHUK9g=w1200"},{id:"g-ksrg-4",judul:"Workshop KSRG — Kolaborasi Peserta",gambar:"https://lh3.googleusercontent.com/pw/AP1GczNaXOjIv4mkTjqUbmxagO975o_7thTQTLqZ1uKXxuYX0B9QIUMB_4-P9W1jR2qdZa7WGz3guR0qIX6RPkZPBbiOsDcbtqegkyPS4eZyZtx55guJ6reX9LXM6gicS8JrbzdJ606RWxKzULDJZIEfamfWoQ=w1200"},{id:"g-ditf-1",judul:"Kegiatan DITF SMKN 12 Surabaya",gambar:"assets/hero-ditf.jpg"},{id:"g-ditf-2",judul:"Jurusan DITF SMKN 12 Surabaya",gambar:"assets/jurusan-ditf.jpg"}]
 };
 const CFG = window.KOMBEL_CONFIG || {};
 const ONLINE = !!(CFG.supabaseUrl && CFG.supabaseAnonKey);
@@ -504,7 +504,7 @@ function migrate(d){
     out.about = DEFAULTS.about;
   const vids={w1:"Q-lLbR4OrV0",w2:"_hWnPbq7MyM",w3:"wKsxrnmdLoI"};
   out.webinar.forEach(w=>{ if(!w.video && vids[w.id]) w.video=vids[w.id]; });
-  if(!Array.isArray(out.galeri)) out.galeri = []; if(!out.contact || out.contact.includes('[Alamat sekolah]')) out.contact = DEFAULTS.contact;
+  if(!Array.isArray(out.galeri) || !out.galeri.length) out.galeri = clone(DEFAULTS.galeri); if(!out.contact || out.contact.includes('[Alamat sekolah]')) out.contact = DEFAULTS.contact;
   return out;
 }
 function loadLocal(){
